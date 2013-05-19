@@ -16,7 +16,7 @@ wget https://bitbucket.org/haikuports/haikuporter/raw/master/installhaikuporter.
 
 == Get Involved ==
 
- * [MailingList The HaikuPorts mailing list] is the community forum.
+ * The HaikuPorts [[MailingList]] is the community forum.
  * Follow us and perhaps join in the porting fun. You'll need a bitbucket.org account.
 
 == Documentation ==
