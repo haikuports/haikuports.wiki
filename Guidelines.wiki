@@ -6,7 +6,7 @@ This page discusses some guidelines about using the !HaikuPorts' Trac site.
 
 == Merging ==
 
-A port should eventually be merged with the original software's main source tree. Many open source projects use the GNU [http://en.wikipedia.org/wiki/GNU_build_system Autotools] in order to be portable on a source level. While the concept is great, [http://www.gnu.org/software/autoconf/ Autoconf] and [http://www.gnu.org/software/automake/ Automake] are quite daunting. It is however worthwhile to learn at least a minimum about the GNU Autotools. The PortingTips contain links to more information about Autoconf and Automake.
+A port should eventually be merged with the original software's main source tree. Many open source projects use the GNU [[http://en.wikipedia.org/wiki/GNU_build_system|Autotools]] in order to be portable on a source level. While the concept is great, [[http://www.gnu.org/software/autoconf|Autoconf]] and [[http://www.gnu.org/software/automake|Automake]] are quite daunting. It is however worthwhile to learn at least a minimum about the GNU Autotools. The PortingTips contain links to more information about Autoconf and Automake.
 
 == The PortLog ==
 
@@ -21,7 +21,7 @@ When you get stuck and give up (hey, don't feel bad), create a new ticket explai
 
 == Platforms ==
 
-[http://ports.haiku-files.org HaikuPorts] originally started out as BePorts and was going to cover ports for BeOS, Zeta and Haiku.  That never really happened and we has since switched to just a single platform, Haiku.  There are different ways in which Haiku can be built, the standard release versions are gcc2/gcc4 hybrids, there's also ways to make it gcc2 only, gcc4 only and gcc4/gcc2 hybrid.  Bep files are usually tested to work in the gcc2 and gcc4 only builds, if they are found to only work for gcc4 they should be marked as such using a MESSAGE entry:
+There are different ways in which Haiku can be built, the standard release versions are gcc2/gcc4 hybrids, there's also ways to make it gcc2 only, gcc4 only and gcc4/gcc2 hybrid.  There is also an x86_64 version that is mostly working now.  Bep files are usually tested to work in the gcc2 and gcc4 only builds, if they are found to only work for gcc4 they should be marked as such using a MESSAGE entry:
 MESSAGE="This port only builds with gcc4."
 
 The status of a port is described by the following keywords:
@@ -33,6 +33,4 @@ The status of a port is described by the following keywords:
 
 == Layout ==
 
-The layout of the portlogs is controlled by the portlog plug-in. To create a new portlog page, locate its [http://www.gentoo-portage.com/ Gentoo Portage] category, then head over to the [PortLog/AddPort AddPort] page to create an entry for the port in the database. Once the entry is created you'll be able to create a version, once the version is created you'll need to create a revision 1, which is where you'll write down your build notes.
-
-If the portlog already exists check for prior builds, there might be notes already there which could point out things you might have missed.  Don't remove old versions or revisions from the portlog, the information can still be valuable.
+The layout of HaikuPorts mirrors the layout used by [[http://www.gentoo-portage.com/ |Gentoo Portage]]. When adding a new port to HaikuPorts, be sure to create a new directory for it under the matching parent directory that was used on Gentoo Portage.  If there isn't one on there then find the one that it fits the best under.
