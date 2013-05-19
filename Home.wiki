@@ -21,6 +21,6 @@ wget https://bitbucket.org/haikuports/haikuporter/raw/master/installhaikuporter.
 
 == Documentation ==
 
-For information about installation, see [wiki:Installation]. To know how to add a HaikuPort to the tree, see AddingPorts.  To make this work, some [wiki:Guidelines] should be followed. [http://ports.haiku-files.org/roadmap The Roadmap] lists a set of the most common/important software packages. It is recommended (recent versions of) these are ported first.
+For information about installation, see [[Installation]]. To know how to add a HaikuPort to the tree, see AddingPorts.  To make this work, some [[Guidelines]] should be followed. [http://ports.haiku-files.org/roadmap The Roadmap] lists a set of the most common/important software packages. It is recommended (recent versions of) these are ported first.
 
 More importantly, solutions to problems faced when porting one application may be valuable when porting another. For this purpose, the PortLog, Trac tickets and the CommonProblems page can be consulted when facing problems.
