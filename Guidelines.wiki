@@ -1,8 +1,6 @@
-[[TOC]]
-
 = Guidelines =
 
-This page discusses some guidelines about using the !HaikuPorts' Trac site.
+This page discusses some guidelines about using the HaikuPorts site.
 
 == Merging ==
 
@@ -17,7 +15,7 @@ When porting an application or library, it is strongly advised you keep a log of
 
 This information can be very helpful to others, after all.
 
-When you get stuck and give up (hey, don't feel bad), create a new ticket explaining the problem. Also link to this ticket from within the port's PortLog. Consult TracLinks on how to do that. The tickets should be assigned to the component that corresponds to the port.
+When you get stuck and give up (hey, don't feel bad), create a new issue explaining the problem.
 
 == Platforms ==
 
