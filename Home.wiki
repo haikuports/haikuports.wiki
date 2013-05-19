@@ -4,7 +4,7 @@ HaikuPorts is a centralized collection of software ported to the [[http://www.ha
 
 === HaikuPorter ===
 
-The HaikuPorter tool is provided to ease the fetching, patching and building of source code. It can be compared to a slim version of [http://www.gentoo.org/main/en/about.xml Gentoo Portage]. Each port contains the Haiku-specific patches to the original source code. It fetches the original source code, applies the Haiku-specific patches, builds, and optionally installs the port. This package management aspect, however, is by no means the essence of the !HaikuPorts project.
+The HaikuPorter tool is provided to ease the fetching, patching and building of source code. It can be compared to a slim version of [[http://www.gentoo.org/main/en/about.xml|Gentoo Portage]]. Each port contains the Haiku-specific patches to the original source code. It fetches the original source code, applies the Haiku-specific patches, builds, and optionally installs the port. This package management aspect, however, is by no means the essence of the !HaikuPorts project.
 
 == Get Started ==
 
