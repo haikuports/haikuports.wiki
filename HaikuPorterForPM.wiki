@@ -4,7 +4,7 @@ This page and its subpages describe the second version of HaikuPorter, which is 
 
 == Introduction ==
 
-HaikuPorter is a command line Python application that, using the information contained in a HaikuPort's [wiki:HaikuPorterForPM/BuildRecipes build recipe file]:
+HaikuPorter is a command line Python application that, using the information contained in a HaikuPort's [[HaikuPorterForPM/BuildRecipes|build recipe file]]:
  * fetches one or more original source code archives
  * extracts these archives
  * patches the sources for compilation on Haiku
@@ -14,16 +14,16 @@ HaikuPorter is a command line Python application that, using the information con
 HaikuPorter can automatically resolve any dependencies on other HaikuPorts that have been declared in the recipe file, i.e. if any of the required packages are missing, the port that produces those packages will be built first.
 
 HaikuPorter itself needs two more things:
- [wiki:HaikuPorterForPM/HaikuPortsConf /etc/HaikuPorts.conf]::
+ [[HaikuPorterForPM/HaikuPortsConf|/etc/HaikuPorts.conf]]::
   Contains global HaikuPorter options
- [wiki:HaikuPorterForPM/PortsTree A ports tree]:: 
+ [[HaikuPorterForPM/PortsTree|A ports tree]]:: 
   Contains recipe files for all the ports to be built
 
 == Build Recipe Files ==
 
 For a particular version of a port a build recipe file specifies what packages shall be built for that port and the build recipe provides all required information for that purpose.
 
-More info on build recipes is available on this subpage: [wiki:HaikuPorterForPM/BuildRecipes Build Recipe Files]
+More info on build recipes is available on this subpage: [[HaikuPorterForPM/BuildRecipes|Build Recipe Files]]
 
 == Ports and Packages ==
 
@@ -31,13 +31,13 @@ Each port will produce a set of packages, typically a base package containing th
 
 All the packages built by HaikuPorter are being collected in the 'packages'-folder of the ports tree.
 
-More info on ports and their packages is available on this subpage: [wiki:HaikuPorterForPM/PortsAndPackages Ports and Packages]
+More info on ports and their packages is available on this subpage: [[HaikuPorterForPM/PortsAndPackages|Ports and Packages]]
 
 == The Repository ==
 
-For each port, the most current version that has been marked as stable for the Haiku platform HaikuPorter is running on will be considered the active one. For all active ports, a [http://dev.haiku-os.org/wiki/PackageManagement/BuildingPackages#The.PackageInfo .PackageInfo]-file representing that to-be-built package will be put into the `repository`-folder of the ports tree. Only this set of active package-infos will be considered during dependency resolution among ports.
+For each port, the most current version that has been marked as stable for the Haiku platform HaikuPorter is running on will be considered the active one. For all active ports, a [[http://dev.haiku-os.org/wiki/PackageManagement/BuildingPackages#The.PackageInfo|.PackageInfo]] file representing that to-be-built package will be put into the `repository`-folder of the ports tree. Only this set of active package-infos will be considered during dependency resolution among ports.
 
-More info on the repository is available on this subpage: [wiki:HaikuPorterForPM/Repository The Repository]
+More info on the repository is available on this subpage: [[HaikuPorterForPM/Repository|The Repository]]
 
 == Handling Requirements ==
 
@@ -62,12 +62,12 @@ Apart from Python, HaikuPorter itself requires the following programs/packages:
 
 === Requirements defined by a recipe file ===
 
-In order to be able to automatically resolve dependencies and build ports in the correct order, HaikuPorter relies on the build recipe files to actually declare those dependencies. Haiku's [http://dev.haiku-os.org/wiki/PackageManagement/PackagingPolicy packaging policy] strongly advises packagers to declare dependencies on specific commands and libraries, not on other packages.
+In order to be able to automatically resolve dependencies and build ports in the correct order, HaikuPorter relies on the build recipe files to actually declare those dependencies. Haiku's [[http://dev.haiku-os.org/wiki/PackageManagement/PackagingPolicy|packaging policy]] strongly advises packagers to declare dependencies on specific commands and libraries, not on other packages.
 
-More info on how to handle requirements is available on this subpage: [wiki:HaikuPorterForPM/HandlingRequirements Handling Requirements]
+More info on how to handle requirements is available on this subpage: [[HaikuPorterForPM/HandlingRequirements|Handling Requirements]]
 
 == Usage of HaikuPorter ==
 
-`haikuporter -h` will show usage info, more detailed usage information is given on this subpage: [wiki:HaikuPorterForPM/Usage Usage].
+`haikuporter -h` will show usage info, more detailed usage information is given on this subpage: [[HaikuPorterForPM/Usage|Usage]].
 
 In order to build a port, just use 'haikuporter <portName>'
