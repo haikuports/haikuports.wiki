@@ -110,28 +110,25 @@ The following shell functions are defined by HaikuPorter to make them available 
 
 ==== addAppDeskbarSymlink() ====
 
- **usage:** `addAppDeskbarSymlink <appPath> [ <entryName> ]`
-
- **purpose:** Creates a Deskbar symlink for an application.
- 
- **params::**
+ **usage::** `addAppDeskbarSymlink <appPath> [ <entryName> ]`
+ \\**purpose::** Creates a Deskbar symlink for an application.
+ \\**params::**
  * **appPath:** The absolute path to the application executable.
  * **entryName:** The name of the application as it shall appear in the Deskbar. Can be omitted, in which case the file name of the application executable is used.
 
 ==== addPreferencesDeskbarSymlink() ====
 
- **usage:** `addPreferencesDeskbarSymlink <appPath> [ <entryName> ]`
- **purpose:** Creates a Deskbar symlink for a preferences application.
- **params:**
+ **usage::** `addPreferencesDeskbarSymlink <appPath> [ <entryName> ]`
+ \\**purpose::** Creates a Deskbar symlink for a preferences application.
+ \\**params::**
  * **appPath:** The absolute path to the application executable.
  * **entryName:** The name of the application as it shall appear in the Deskbar. Can be omitted, in which case the file name of the application executable is used.
 
 ==== defineDebugInfoPackage() ====
 
  **usage::** `defineDebugInfoPackage [ --directory <toDirectory> ] <basePackageName> <path> ...`
-
- **purpose::** Defines a debug info package for another package. Must be invoked at top level (i.e. not in one of the action functions). The specified base package contains the specified files from which debug infos shall be extracted. At the end of the installation phase (i.e. after 'INSTALL' returns) the debug infos are extracted into separate files and moved into a respective debug info package.
- **params::**
+ \\**purpose::** Defines a debug info package for another package. Must be invoked at top level (i.e. not in one of the action functions). The specified base package contains the specified files from which debug infos shall be extracted. At the end of the installation phase (i.e. after 'INSTALL' returns) the debug infos are extracted into separate files and moved into a respective debug info package.
+ \\**params::**
  * **toDirectory:** The path to the directory where the debug info files shall be placed. The default is '$debugInfoDir'.
  * **basePackageName:** The name of the base package the files belong to. This also defines the name of the debug info package ('<basePackageName>_debuginfo') and its dependency.
  * **path:** The path to a file from which the debug info shall be extracted. An arbitrary number of files can be specified.
@@ -139,54 +136,47 @@ The following shell functions are defined by HaikuPorter to make them available 
 ==== extractDebugInfo() ====
 
  **usage::**`extractDebugInfo <path> <debugInfoPath>`
-
- **purpose::** Extracts the debug info from a file into a debug info file.
- params::
+ \\**purpose::** Extracts the debug info from a file into a debug info file.
+ \\**params::**
  * **path:** The path to the file from which to extract the debug info.
  * **debugInfoPath:** The path of the to-be-created debug info file. The containing directory (and all missing ancestor directories) are created, if necessary.
 
 ==== fixDevelopLibDirReferences() ====
 
  **usage::**`fixDevelopLibDirReferences <file> ...`
-
- **purpose::** Replaces instances of `$libDir` in the given files with `$developLibDir`. This is useful for fixing a `<portname>-config` script with respect to where it locates development libraries. Usually, those believe libraries to be found in `$libDir`, but on Haiku, those live in `$developLibDir`.
+ \\**purpose::** Replaces instances of `$libDir` in the given files with `$developLibDir`. This is useful for fixing a `<portname>-config` script with respect to where it locates development libraries. Usually, those believe libraries to be found in `$libDir`, but on Haiku, those live in `$developLibDir`.
 
 ==== fixPkgconfig() ====
 
  **usage::**`fixPkgConfig`
-
- **purpose::** Moves `pkgconfig`-subfolder from $libDir to $developLibDir and adjusts all files in there to reference libraries via `$prefix/develop/lib` and headers via `$prefix/develop/headers`.
+ \\**purpose::** Moves `pkgconfig`-subfolder from $libDir to $developLibDir and adjusts all files in there to reference libraries via `$prefix/develop/lib` and headers via `$prefix/develop/headers`.
 
 ==== packageEntries() ====
 
  **usage::**`packageEntries <packageSuffix> <entry> ...`
-
- **purpose::** Moves the given entries to the packaging directory for the sibling package specified by `packageSuffix`. In effect, the given entries will not be put into the main package, but they will be put into the sibling package instead.
- params::
+ \\**purpose::** Moves the given entries to the packaging directory for the sibling package specified by `packageSuffix`. In effect, the given entries will not be put into the main package, but they will be put into the sibling package instead.
+ \\**params::**
  * **packageSuffix:** The suffix of the sibling package where the entries should be moved to.
  * **entry:** Specifies a single entry to be moved from the main package to the sibling package. The given entry paths can be absolute or relative to `$prefix`.
 
 ==== prepareInstalledDevelLib() ====
 
  **usage::**`prepareInstalledDevelLib <libBaseName> [ <soPattern> [ <pattern> ] ]`
-
- **purpose::** Moves all libraries matching a given base name from $prefix/lib to $prefix/develop/lib and creates symlinks as required.
- params::
- - libBaseName: The base name of the library, e.g. "libfoo".
- - soPattern: The glob pattern to be used to enumerate the shared library entries. Is appended to $libDir/${libBaseName}' to form the complete pattern. Defaults to ".so*".
- * pattern: The glob pattern to be used to enumerate all library entries. Is appended to $libDir/${libBaseName} to form the complete pattern. Defaults to ".*".
+ \\**purpose::** Moves all libraries matching a given base name from $prefix/lib to $prefix/develop/lib and creates symlinks as required.
+ \\**params::**
+ * **libBaseName:** The base name of the library, e.g. "libfoo".
+ * **soPattern:** The glob pattern to be used to enumerate the shared library entries. Is appended to $libDir/${libBaseName}' to form the complete pattern. Defaults to ".so*".
+ * **pattern:** The glob pattern to be used to enumerate all library entries. Is appended to $libDir/${libBaseName} to form the complete pattern. Defaults to ".*".
 
 ==== prepareInstalledDevelLibs() ====
 
  **usage::**`prepareInstalledDevelLibs <libBaseName> ...`
-
- **purpose::** Invokes `prepareInstalledDevelLib()` for all given library base names (using the defaults for `soPattern` and `pattern`).
+ \\**purpose::** Invokes `prepareInstalledDevelLib()` for all given library base names (using the defaults for `soPattern` and `pattern`).
 
 ==== runConfigure() ====
 
  **usage::**`runConfigure [ --omit-dirs <dirsToOmit> ] <configure> <argsToConfigure> ...`
-
- **purpose::** Helper function to invoke a configure script with the correct directory arguments.
+ \\**purpose::** Helper function to invoke a configure script with the correct directory arguments.
  params::
  * **configure:** The configure program to be called.
  * **dirsToOmit:** Space-separated list of directory arguments not to be passed to configure, e.g. "docDir manDir" (as a single argument!).
