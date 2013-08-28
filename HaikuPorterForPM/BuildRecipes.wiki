@@ -282,7 +282,7 @@ As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package wor
 * **Default:** `""`
 
 ==== BUILD_REQUIRES ====
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult {[http://dev.haiku-os.org/wiki/PackageManagement/BuildingPackages|Building Packages]].
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [[http://dev.haiku-os.org/wiki/PackageManagement/BuildingPackages|Building Packages]].
 * **Purpose:** Defines the set of development libraries (or other files with a similar purpose) that are required during the build process. Usually, this will be one `devel`-library specification for every library the built package depends on.
 * **Required:** No
 * **Default:** `""`
