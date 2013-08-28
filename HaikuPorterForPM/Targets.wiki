@@ -91,7 +91,7 @@ With the move to package management, we would like to get .recipe files updated/
 * libart_lgpl-2.3.21
 * lcms-2.1
 * libmad-0.15.1b
-* libao-1.0.0
+* --libao-1.0.0--
 * libmodplug-0.8.8.4
 * libmikmod-3.1.11
 * libogg-1.3.0
