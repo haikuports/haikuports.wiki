@@ -35,7 +35,7 @@ With the move to package management, we would like to get .recipe files updated/
 * BeZillaBrowser-2.0.0.22pre
 * burnitnow-39
 * --bzip2-1.0.6--
-* ccache-3.0.1
+* --ccache-3.1.9--
 * --cdrtools-3.01a07--
 * --libpcre-8.21--
 * clockwerk-80
@@ -44,7 +44,7 @@ With the move to package management, we would like to get .recipe files updated/
 * --subversion-1.6.18--
 * --texinfo-4.13a--
 * --expat-2.0.1--
-* fastdep-0.16
+* --fastdep-0.16--
 * friss-29
 * --gettext-0.18.1.1--
 * --gitdoc-1.7.10.2--
