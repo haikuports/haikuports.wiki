@@ -51,7 +51,7 @@ With the move to package management, we would like to get .recipe files updated/
 * --git-1.7.10.2--
 * --gperf-3.0.4--
 * --groff-1.20.1--
-* libevent-2.0.10
+* libevent-2.0.10 <-- needs a bit more work still
 * --libiconv-1.13.1--
 * liblayout-1.4.0
 * --libmng-1.0.10--
@@ -84,7 +84,7 @@ With the move to package management, we would like to get .recipe files updated/
 * --jpeg-8d--
 * --libpng-1.5.12--
 * lua-5.1.4-3
-* fribidi-0.19.2
+* --fribidi-0.19.5--
 * libpaper-1.1.24
 * flac-1.2.1
 * --speex-1.2rc1--
