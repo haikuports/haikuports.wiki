@@ -2,6 +2,6 @@
 
 The !HaikuPorts mailing lists serve for discussion of the ports, and notifications of Subversion or Trac changes. There is a developer mailing list, a subversion mailing list, a Trac mailing list and a user mailing list. The user mailing list can be used for requesting ports and asking questions about ports (but please create a ticket if you encounter a bug).
 
-You can subscribe to the mailing lists by using the subscription forms on [http://lists.ports.haiku-files.org/listinfo.cgi this page].  Similarly, you can unsubscribe by using the form.
+You can subscribe to the mailing lists by using the subscription forms on [[http://lists.ports.haiku-files.org/listinfo.cgi|this page]].  Similarly, you can unsubscribe by using the form.
 
-The developers and users mailing lists are being [http://dir.gmane.org/index.php?prefix=gmane.os.haiku.ports archived by GMANE].
+The developers and users mailing lists are being [[http://dir.gmane.org/index.php?prefix=gmane.os.haiku.ports|archived by GMANE]].
