@@ -87,6 +87,7 @@ With the move to package management, we would like to get .recipe files updated/
 * --fribidi-0.19.5--
 * --libpaper-1.1.24--
 * flac-1.2.1
+* fontconfig
 * --speex-1.2rc1--
 * --libmng-1.0.10--
 * --libart_lgpl-2.3.21--
