@@ -148,7 +148,7 @@ The following shell functions are defined by HaikuPorter to make them available 
 
 ==== fixPkgconfig() ====
 
- **usage::**`fixPkgConfig`
+ **usage::**`fixPkgconfig`
  \\**purpose::** Moves `pkgconfig`-subfolder from $libDir to $developLibDir and adjusts all files in there to reference libraries via `$prefix/develop/lib` and headers via `$prefix/develop/headers`.
 
 ==== packageEntries() ====
