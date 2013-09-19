@@ -2,7 +2,7 @@
 
 With the move to package management, we would like to get .recipe files updated/created for everything that was an OptionalPackage or OptionalLibPackage in Haiku R1 Alpha 4.  Here is a list to work from.  This is a goal, not a requirement.
 
-* readline-6.2
+* --readline-6.2--
 * --libedit--
 * --autoconf-2.68--
 * --automake-1.11.1--
