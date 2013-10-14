@@ -38,8 +38,4 @@ git checkout package-management
 
 == Documentation ==
 
-For information about installation, see [[Installation]]. To know how to add a HaikuPort to the tree, see AddingPorts.  To make this work, some [[Guidelines]] should be followed.
-
-== HaikuPorter For Package Management ==
-
 Haiku is making the move to Package Management and HaikuPorter is changing to support that move: [[HaikuPorterForPM|HaikuPorterForPM]]
