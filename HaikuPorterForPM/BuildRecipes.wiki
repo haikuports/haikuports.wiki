@@ -190,7 +190,7 @@ These are the global (i.e. one instance per port) environment variables recogniz
 
 ==== BUILD_PACKAGE_ACTIVATION_PHASE ====
 * **Type:** String - one of ['BUILD', 'TEST' or 'INSTALL']
-* **Purpose:** Tell HaikuPorter in which build phase the [wiki:HaikuPorterForPM/PortsAndPackages#TheBuildPackages build package(s)] should be activated. By default, this happens just before the `BUILD` phase, but if a port depends on being able to execute its own binaries during the build (`autoconf` is an example), this must happen at a later phase (usually `INSTALL`).
+* **Purpose:** Tell HaikuPorter in which build phase the [[PortsAndPackages#TheBuildPacakges|build package(s)]] should be activated. By default, this happens just before the `BUILD` phase, but if a port depends on being able to execute its own binaries during the build (`autoconf` is an example), this must happen at a later phase (usually `INSTALL`).
 * **Required:** No
 * **Default:** 'BUILD'
 
