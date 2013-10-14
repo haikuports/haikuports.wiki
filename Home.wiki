@@ -8,10 +8,27 @@ The HaikuPorter tool is provided to ease the fetching, patching and building of 
 
 == Get Started ==
 
- * Ports checkout: ''git clone https://bitbucket.org/haikuports/haikuports.git''
+ * Ports checkout:
+{{{
+git clone https://bitbucket.org/haikuports/haikuports.git
+
+Or for those with commit access
+
+git clone git@bitbucket.org:haikuports/haikuports.git
+}}}
  * Install the HaikuPorts system on your Haiku:
 {{{
-wget https://bitbucket.org/haikuports/haikuporter/raw/master/installhaikuporter.sh -O- -q | sh -
+git clone https://bitbucket.org/haikuports/haikuporter.git 
+
+Or for those with commit access
+
+git clone git@bitbucket.org:haikuports/haikuporter.git
+}}}
+ * Edit the haikuports.conf file to put in your info and haikuports pathname
+
+ * For working on the package-management .recipe files in your haikuporter and haikuports directories run:
+{{{
+git checkout package-management
 }}}
 
 == Get Involved ==
