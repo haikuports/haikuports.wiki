@@ -33,4 +33,4 @@ git clone git@bitbucket.org:haikuports/haikuporter.git
 
 == Documentation ==
 
-Haiku is making the move to Package Management and HaikuPorter has changed to support that move: [[HaikuPorterForPM|HaikuPorterForPM]]
+Haiku has moved to Package Management and HaikuPorter has changed to support that move: [[HaikuPorterForPM|HaikuPorterForPM]]
