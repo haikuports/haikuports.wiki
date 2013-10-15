@@ -26,11 +26,6 @@ git clone git@bitbucket.org:haikuports/haikuporter.git
 }}}
  * Edit the haikuports.conf file to put in your info and haikuports pathname
 
- * For working on the package-management .recipe files in your haikuporter and haikuports directories run:
-{{{
-git checkout package-management
-}}}
-
 == Get Involved ==
 
  * The HaikuPorts [[MailingList]] is the community forum.
@@ -38,4 +33,4 @@ git checkout package-management
 
 == Documentation ==
 
-Haiku is making the move to Package Management and HaikuPorter is changing to support that move: [[HaikuPorterForPM|HaikuPorterForPM]]
+Haiku is making the move to Package Management and HaikuPorter has changed to support that move: [[HaikuPorterForPM|HaikuPorterForPM]]
