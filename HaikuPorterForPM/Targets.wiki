@@ -76,7 +76,7 @@ With the move to package management, we would like to get .recipe files updated/
 * --tar-1.26--
 * --TimGMSoundFont--
 * TrackerNewTemplates
-* vim-7.4
+* --vim-7.4--
 * --vision-908--
 * --WonderBrush-2.1.2--
 * --dos2unix--
