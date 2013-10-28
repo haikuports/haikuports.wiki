@@ -26,7 +26,8 @@ With the move to package management, we would like to get .recipe files updated/
 * sdl2-mixer
 * sdl2-net
 * sdl2-image
-
+* transmission
+* doxygen
 * guilib-1.2.1
 * allegro-4.4.1.1
 * dumb-0.9.3
@@ -82,6 +83,7 @@ others?
 * clockwerk-80
 * --curl-7.26.0--
 * --cvs-1.12.13.1--
+* doxygen
 * --subversion-1.6.18--
 * --texinfo-4.13a--
 * --expat-2.0.1--
@@ -117,6 +119,7 @@ others?
 * --tar-1.26--
 * --TimGMSoundFont--
 * TrackerNewTemplates
+* transmission
 * --vim-7.4--
 * --vision-908--
 * --WonderBrush-2.1.2--
@@ -150,7 +153,7 @@ others?
 * --sge-030809--
 * --smjpeg-0.2.1--
 * --smpeg-0.4.5--
-* guilib-1.2.1
+* --guilib-1.2.1--
 * --sdl-net-1.2.8--
 * --sdl-mixer-1.2.11--
 * --sdl-sound-1.0.3--
