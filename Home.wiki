@@ -34,3 +34,7 @@ git clone git@bitbucket.org:haikuports/haikuporter.git
 == Documentation ==
 
 Haiku has moved to Package Management and HaikuPorter has changed to support that move: [[HaikuPorterForPM|HaikuPorterForPM]]
+
+== Find Directory and Find Path ==
+
+ * Recently added to Haiku is FindPath, here you can learn how and where to use it: [[FindPath|FindPath]]
