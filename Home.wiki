@@ -24,7 +24,8 @@ Or for those with commit access
 
 git clone git@bitbucket.org:haikuports/haikuporter.git
 }}}
- * Edit the haikuports.conf file to put in your info and haikuports pathname
+ * cp haikuports-sample.conf ~/config/settings/haikuports.conf
+ * lpe ~/config/settings/haikuports.conf and adjust the settings
 
 == Get Involved ==
 
