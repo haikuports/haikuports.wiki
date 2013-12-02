@@ -1,6 +1,6 @@
 = Global HaikuPorter Configuration =
 
-Global HaikuPorter options are specified in the file /etc/haikuports.conf. This file is expected to be a shell script which can be sourced (executed) by HaikuPorter. The resulting set of environment variables is scanned for the global options known by HaikuPorter.
+Global HaikuPorter options are specified in the file /boot/home/config/settings/haikuports.conf. This file is expected to be a shell script which can be sourced (executed) by HaikuPorter. The resulting set of environment variables is scanned for the global options known by HaikuPorter.
 
 Here's an example:
 {{{
@@ -9,6 +9,9 @@ Here's an example:
 TREE_PATH="/Sources/haikuports.git"
 PACKAGER="Peter Packman <packman@example.org>"
 
+ARCHITECTURES="x86_gcc2"
+SECONDARY_ARCHITECTURES="x86"
+
 # ALLOW_UNTESTED=yes
 
 }}}
@@ -16,7 +19,7 @@ PACKAGER="Peter Packman <packman@example.org>"
 
 == Available Options ==
 
-=== ALLOW_TESTED ===
+=== ALLOW_UNTESTED ===
  * **Type:** YesNo
  * **Contents:** 'yes' if packages that have been marked as untested on the current Haiku architecture should be considered, 'no' if not. Normally, this will be 'no', but if you're interested in testing new packages built by recipes that haven't been tested on the Haiku architecture that you are using HaikuPorter on, you can ask HaikuPorter to do that by setting this option to 'yes'.
  * **Required:** No
