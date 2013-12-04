@@ -1,2 +1,31 @@
-coming soon...
-Test
+There are two ways to make a pull request. First method requires the git command-line program to be installed. The other one uses the websites and three of the major ones used that support pull requests will be covered in this guide.
+
+== Using command-line program ==
+As listed in the [[http://git-scm.com/docs/git-request-pull|git request-pull documentation]], the syntax of git request pull is:
+
+{{{
+#!bash
+git request-pull [-p] <start> <url> [<end>]
+}}}
+
+Confusing this may seem, there is another version which works and is much simpler and is mentioned [[http://git-scm.com/book/ch5-2.html|here]]. The sample code in it is:
+
+{{{
+#!bash
+git request-pull origin/master myfork
+}}}
+
+Where origin is the main repository and myfork is your fork that you want to be pulled. Remember to key in
+{{{
+#!bash
+origin/master
+}}}
+instead of
+{{{
+#!bash
+origin
+}}}
+
+= Using the websites =
+== Bitbucket ==
+At the page of the repository, click the "Pull request" button above the downloads.
