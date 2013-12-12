@@ -27,6 +27,12 @@ git clone git@bitbucket.org:haikuports/haikuporter.git
  * cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf
  * lpe ~/config/settings/haikuports.conf and adjust the settings
 
+If you put haikuporter in /boot/home/haikuporter you can then symlink it so that you can run it from anywhere:
+{{{
+ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
+}}}
+
+
 == Get Involved ==
 
  * The HaikuPorts [[MailingList]] is the community forum.
