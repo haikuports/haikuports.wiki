@@ -4,10 +4,8 @@ With the move to package management, we would like to get .recipe files updated/
 
 * ABI-compliance-checker-1.12
 * bzr-2.5.1
-* beae-22
 * bebook_20081026
 * BeHappy-1.0.6
-* BePDF-1.1.1b3
 * BeZillaBrowser-2.0.0.22pre
 * armyknife
 * burnitnow-39
@@ -32,16 +30,7 @@ With the move to package management, we would like to get .recipe files updated/
 * dumb-0.9.3
 * jgmod-0.99
 --------------------------------------------------------------
-These have newer versions than are present in the latest Haiku nighties:
-* curl
-* openssl
-* sqlite
-* git
-* python-2.7.x
 
-others?
-
---------------------------------------------------------------
 * --readline-6.2--
 * --libedit--
 * --autoconf-2.68--
@@ -68,11 +57,11 @@ others?
 * --sqlite-3.7.13--
 * bzr-2.5.1
 * armyknife
-* beae-22
+* --beae-1.2--
 * --beam-1.2alpha--
 * bebook_20081026
 * BeHappy-1.0.6
-* BePDF-1.1.1b3
+* --BePDF-1.1.1b3--
 * BeZillaBrowser-2.0.0.22pre
 * burnitnow-39
 * --bzip2-1.0.6--
