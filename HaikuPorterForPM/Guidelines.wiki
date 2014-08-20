@@ -23,16 +23,14 @@ DESCRIPTION="
 
 **Right:**
 {{{
-DESCRIPTION="
-VIGRA stands for "Vision with Generic Algorithms". It's an image processing \
+DESCRIPTION="VIGRA stands for "Vision with Generic Algorithms". It's an image processing \
 and analysis library that puts its main emphasis on customizable algorithms \
 and data structures. VIGRA is especially strong for multi-dimensional images, \
 because many algorithms (e.g. filters, feature computation, superpixels) are \
 implemented for arbitrary high dimensions. By using template techniques \
 similar to those in the C++ Standard Template Library, you can easily adapt \
 any VIGRA component to the needs of your application, without thereby giving \
-up execution speed.
-"
+up execution speed."
 }}}
 
 === Source directory
