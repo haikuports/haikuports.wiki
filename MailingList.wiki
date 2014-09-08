@@ -1,7 +1,5 @@
 = Mailing Lists =
 
-The HaikuPorts mailing lists serve for discussion of the ports, and notifications of Git changes. There is a developer mailing list, a commits mailing list and a user mailing list. The user mailing list can be used for requesting ports and asking questions about ports (but please create a new issue ticket if you encounter a bug).
-
-You can subscribe to the mailing lists by using the subscription forms on [[http://lists.ports.haiku-files.org/listinfo.cgi|this page]].  Similarly, you can unsubscribe by using the form.
+The HaikuPorts mailing lists serve for discussion of the ports, and notifications of Git changes. There is a [[http://lists.ports.haiku-files.org/listinfo.cgi/haikuports-devs-ports.haiku-files.org|developer mailing list]], a [[http://lists.ports.haiku-files.org/listinfo.cgi/haikuports-svn-ports.haiku-files.org|commits mailing list]] and a [[http://lists.ports.haiku-files.org/listinfo.cgi/haikuports-users-ports.haiku-files.org|users mailing list]]. The user mailing list can be used for requesting ports and asking questions about ports (but please create a new issue ticket if you encounter a bug).
 
 The developers and users mailing lists are being [[http://dir.gmane.org/index.php?prefix=gmane.os.haiku.ports|archived by GMANE]].
