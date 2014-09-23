@@ -11,21 +11,15 @@ The HaikuPorter tool is provided to ease the fetching, patching and building of 
  * Ports checkout:
 {{{
 git clone https://bitbucket.org/haikuports/haikuports.git
-
-Or for those with commit access
-
-git clone git@bitbucket.org:haikuports/haikuports.git
+git clone git@bitbucket.org:haikuports/haikuports.git (if you have commit access)
 }}}
  * Install the HaikuPorts system on your Haiku:
 {{{
-git clone https://bitbucket.org/haikuports/haikuporter.git 
-
-Or for those with commit access
-
-git clone git@bitbucket.org:haikuports/haikuporter.git
+git clone https://bitbucket.org/haikuports/haikuporter.git
+git clone git@bitbucket.org:haikuports/haikuporter.git (if you have commit access)
 }}}
- * cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf
- * lpe ~/config/settings/haikuports.conf and adjust the settings
+ * {{{cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf}}}
+ * {{{lpe ~/config/settings/haikuports.conf}}} and adjust the settings
 
 If you put haikuporter in /boot/home/haikuporter you can then symlink it so that you can run it from anywhere:
 {{{
@@ -44,4 +38,4 @@ Haiku has moved to Package Management and HaikuPorter has changed to support tha
 
 == Find Directory and Find Path ==
 
- * Recently added to Haiku is FindPath, here you can learn how and where to use it: [[FindPath|FindPath]]
+Recently added to Haiku is FindPath, here you can learn how and where to use it: [[FindPath|FindPath]]
