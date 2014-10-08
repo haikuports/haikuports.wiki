@@ -8,20 +8,12 @@ The HaikuPorter tool is provided to ease the fetching, patching and building of 
 
 == Get Started ==
 
- * Ports checkout:
-{{{
-git clone https://bitbucket.org/haikuports/haikuports.git
-git clone git@bitbucket.org:haikuports/haikuports.git (if you have commit access)
-}}}
- * Install the HaikuPorts system on your Haiku:
-{{{
-git clone https://bitbucket.org/haikuports/haikuporter.git
-git clone git@bitbucket.org:haikuports/haikuporter.git (if you have commit access)
-}}}
+ * Ports checkout: {{{git clone https://bitbucket.org/haikuports/haikuports.git}}}
+ * Install the HaikuPorter tool: {{{git clone https://bitbucket.org/haikuports/haikuporter.git}}}
  * {{{cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf}}}
  * {{{lpe ~/config/settings/haikuports.conf}}} and adjust the settings
 
-If you put haikuporter in /boot/home/haikuporter you can then symlink it so that you can run it from anywhere:
+If you put {{{haikuporter}}} in {{{/boot/home/haikuporter}}} you can then symlink it so that you can run it from anywhere:
 {{{
 ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
 }}}
