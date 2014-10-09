@@ -8,12 +8,12 @@ A build recipe is a special kind of shell script that tells HaikuPorter the spec
 
 There's a two-way "communication" (using environment variables and shell functions) between HaikuPorter and the build recipe script:
 
-### Input (HaikuPorter -> Build Recipe Script)
+### Input (HaikuPorter → Build Recipe Script)
 A set of environment variables is set up by HaikuPorter and passed down to the script at invocation time. These variables can be inspected by the recipe script in order to adjust details of the build configuration. Most notably, a lot of variables correspond to directories where files should be put by the build.
 
 Additionally, several shell functions are being made available to the recipe script, which can (and should!) be invoked by the recipe in order to do some specific tasks (e.g. invoking the `configure` script or processing built static libraries).
 
-### Output (Build Recipe Script -> HaikuPorter)::
+### Output (Build Recipe Script → HaikuPorter)
 Several environment variables need to be initialized by the recipe script in order to pass information about build details back to HaikuPorter.
 
 Additionally, shell functions implementing the different build phases have to be defined by the recipe script. HaikuPorter will invoke these functions when needed (e.g. the actual commands to be used for building a port must be defined in a shell function named `BUILD`).
@@ -102,7 +102,7 @@ When the ports tree for cross-builds is active, there are some more variables av
 
  * **buildMachineTriple:** The machine-triple for the machine HaikuPorter is running on (e.g. `i586-pc-haiku_gcc2`)
  * **buildMachineTripleAsName:** The machine-triple for the machine HaikuPorter is running on as a name usable in requires/provides definitions (e.g. `i586_pc_haiku_gcc2`)
- * **crossSysrootDir:** [Only for cross builds]: ="/boot/cross-sysroot/x86_gcc2"
+ * **crossSysrootDir:** The cross-sysroot directory (only for cross builds, e.g. `/boot/cross-sysroot/x86_gcc2`)
  * **targetMachineTriple:** The machine-triple for the machine this port is being built for (e.g. `i586-pc-haiku_gcc2`)
  * **targetMachineTripleAsName:** The machine-triple for the machine this port is being built for as a name usable in requires/provides definitions (e.g. `i586_pc_haiku_gcc2`)
 

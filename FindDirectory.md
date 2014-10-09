@@ -4,14 +4,14 @@ When referencing paths, it is best to use Haiku's Find Directory functionality. 
 
 Terminal
 ------------------------------------------
-```
+```bash
 export USER_SETTINGS_DIRECTORY=`/bin/finddir B_USER_SETTINGS_DIRECTORY`
 ```
 To test this, try `finddir B_USER_SETTINGS_DIRECTORY`.
 
 Shell Script
 -------------------------------------------
-```
+```bash
 APPS_DIR=`finddir B_APPS_DIRECTORY`
 echo ${APPS_DIR}
 ```

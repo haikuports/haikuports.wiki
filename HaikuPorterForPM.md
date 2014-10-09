@@ -7,6 +7,7 @@ Introduction
 -------------------------------------
 
 HaikuPorter is a command line Python application that, using the information contained in a HaikuPort's [build recipe file](HaikuPorter/BuildRecipes):
+
  * fetches one or more original source code archives
  * extracts these archives
  * patches the sources for compilation on Haiku

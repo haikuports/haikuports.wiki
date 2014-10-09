@@ -6,7 +6,7 @@ Options
 
 In order to see the available options, please invoke `haikuporter --help`.
 
-```
+```text
 Usage: haikuporter [options] portname[-portversion]
 
 Options:
