@@ -1,0 +1,73 @@
+Guidelines
+================================
+
+This page contains some advice that should be followed when writing recipes.
+
+General tips
+--------------------------------
+
+All recipes must follow 80-character lines rule. The only exceptions are checksums and links, as these cannot be broken into lines.
+
+### Description
+
+Description should explain what the library or application does in more detail, e.g. it can list features.
+It should not be summary just copied over.
+
+Lines in descriptions should be ended with `\` character so that text displayed in package manager does not have line breaks in wrong places. Description text should not be indented, as it also breaks text layout.
+
+**Wrong:**
+```bash
+DESCRIPTION="
+    C++ computer vision library with emphasize on customizable
+    algorithms and data structures.
+"
+```
+
+**Right:**
+```bash
+DESCRIPTION="VIGRA stands for \"Vision with Generic Algorithms\". It's an image processing \
+and analysis library that puts its main emphasis on customizable algorithms \
+and data structures. VIGRA is especially strong for multi-dimensional images, \
+because many algorithms (e.g. filters, feature computation, superpixels) are \
+implemented for arbitrary high dimensions. By using template techniques \
+similar to those in the C++ Standard Template Library, you can easily adapt \
+any VIGRA component to the needs of your application, without thereby giving \
+up execution speed."
+```
+
+### Source directory
+
+Most sources when unpacked are in directory named <port name>-<port version>. This is default setting for HaikuPorter and if that is the case with package you are porting, you do not need to specify source directory explicitly. However, in other cases you should use `SOURCE_DIR` attribute and specify directory there, instead of using `cd`.
+
+**NOTE:** Sometimes using `cd` in your recipes is necessary. It is unallowed only when used to navigate to package's main directory.
+
+### Archive name
+
+Our policy specifies that all archives' names should be in <port name>-<port version> format. Again, most packages are named like that. For those that are not, use `SRC_FILENAME` attribute.
+
+### $portName variable
+
+Be careful when using `$portName` variable in attributes like `SRC_FILENAME`, `SOURCE_DIR` or `PATCHES`. `$portName` contains secondary architecture suffix, so when hybrid package is built it becomes <port name>_<architecture>. This is not a problem when package does not declare `SECONDARY_ARCHITECTURES`.
+
+### Tools package
+
+Some libraries like *tiff* or *glew* distribute additional tools. These programs should be built only for main architecture and distributed in package which name has `_tools` suffix.
+
+### Versions
+
+Libraries' versions declared in a recipe should match their so file versions. For example, if package provides `libtiff.so`, `libtiff.so.5` and `libtiff.so.5.1.10` corresponding `PROVIDES` line should be as follows:
+```
+lib:libtiff = 5.1.10 compat >= 5
+```
+even if the package's main version is different.
+
+### Revisions
+
+Revisions are used to distinguish different software packages that have the same version. Therefore package revision should be bumped only if the package or it's contents have changed (e.g. changed `PROVIDES` section or binaries built with different flags). Revision should not be bumped if the recipe changed (e.g. added new download locations) but the resulting package is the same.
+
+Hybrid-aware recipes
+----------------------------------------
+
+### Build tools
+
+When building hybrid package tools for right architecture must be used. To achieve that use `$secondaryArchSuffix` variable. Tools for different architectures cannot be mixed. You have to use it for compiler (e.g. `gcc`), linker (e.g. `ld`) and config tools (e.g. `pkg_config`, `sdl_config`). Forgetting to do that can result in *library missing* or *missing symbol* errors.

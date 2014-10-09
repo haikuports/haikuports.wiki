@@ -1,34 +1,37 @@
-= Finding a Directory's Path =
-When referencing paths, it is best to use Haiku's Find Directory functionality. The system defines numerous key directories in the [http://dev.haiku-os.org/browser/haiku/trunk/headers/os/storage/FindDirectory.h os/storage/FindDirectory.h] header. In addition to C/C++, a command line utility `finddir` can be used with the same variable names.
+Finding a Directory's Path
+=========================================
+When referencing paths, it is best to use Haiku's Find Directory functionality. The system defines numerous key directories in the [FindDirectory.h](http://cgit.haiku-os.org/haiku/tree/headers/os/storage/FindDirectory.h) header. In addition to C/C++, a command line utility `finddir` can be used with the same variable names.
 
-== Terminal ==
-{{{
+Terminal
+------------------------------------------
+```
 export USER_SETTINGS_DIRECTORY=`/bin/finddir B_USER_SETTINGS_DIRECTORY`
-}}}
-To test this, try {{{ finddir B_USER_SETTINGS_DIRECTORY }}}
+```
+To test this, try `finddir B_USER_SETTINGS_DIRECTORY`.
 
-== Shell Script ==
-{{{
+Shell Script
+-------------------------------------------
+```
 APPS_DIR=`finddir B_APPS_DIRECTORY`
 echo ${APPS_DIR}
-}}}
+```
 
-== Makefile ==
-# Assuming the makefile sets 
-{{{
+Makefile
+-------------------------------------------
+```
 APPS_DIR:=$(shell finddir B_APPS_DIRECTORY)
-}}}
+```
 
-== C ==
-{{{
-#!rst
+C/C++
+--------------------------------------------
+```diff
 diff -urN tuxpaint-0.9.21/src/fonts.c tuxpaint-0.9.21-haiku/src/fonts.c
 --- tuxpaint-0.9.21/src/fonts.c	2009-06-06 18:22:00.000000000 +0000
 +++ tuxpaint-0.9.21-haiku/src/fonts.c	2009-10-07 07:39:18.000000000 +0000
 @@ -67,6 +67,11 @@
  #include "win32_print.h"
  #endif
- 
+
 +#ifdef __HAIKU__
 +#include <FindDirectory.h>
 +#include <fs_info.h>
@@ -52,29 +55,11 @@ diff -urN tuxpaint-0.9.21/src/fonts.c tuxpaint-0.9.21-haiku/src/fonts.c
  #elif defined(__APPLE__)
      loadfonts(screen, "/System/Library/Fonts");
      loadfonts(screen, "/Library/Fonts");
-}}}
+```
 
-== C++ ==
-{{{
-#!cpp
-// Note: This is untested!
-
-#ifdef __HAIKU__
-#include <FindDirectory.h>
-#include <fs_info.h>
-#endif
-	
-// ...
-
-BPath dir;
-result = find_directory(B_SYSTEM_FONTS_DIRECTORY, &dir);
-loadfonts(screen, dir.Path());
-result = find_directory(B_COMMON_FONTS_DIRECTORY, &dir);
-loadfonts(screen, dir.Path());
-}}}
-
-== Python == 
-{{{
+Python
+--------------------------------------
+```python
 #!python
 #!/bin/env python
 
@@ -84,7 +69,7 @@ import commands
 def FindDirectory(aDir):
 	result = commands.getoutput('finddir %s' % aDir)
 	return result
-	
+
 
 if __name__ == "__main__":
 	# Using the utility function ...
@@ -96,9 +81,9 @@ if __name__ == "__main__":
 	B_APPS_DIRECTORY='Some Text to display the value being set properly'
 	print 'After setting a baloney value:'
 	print B_APPS_DIRECTORY
- 
+
 	# As a one liner ...
 	B_APPS_DIRECTORY = commands.getoutput('finddir B_APPS_DIRECTORY')
 	print 'Using a one liner:'
 	print B_APPS_DIRECTORY
-}}}
+```

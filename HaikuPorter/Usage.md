@@ -1,10 +1,12 @@
-= Usage =
+Usage
+=====================================
 
-== Options ==
+Options
+-------------------------------------
 
-In order to see the available options, please invoke {{{haikuporter --help}}}
+In order to see the available options, please invoke `haikuporter --help`.
 
-{{{
+```
 Usage: haikuporter [options] portname[-portversion]
 
 Options:
@@ -47,5 +49,4 @@ Options:
   -g, --get             get/update the ports tree
   -t, --tree            print out the location of the haikuports source tree
   --lint                scan the ports tree for problems
-}}}
-
+```
