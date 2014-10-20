@@ -28,7 +28,7 @@ How do I use feature-branches?
 4. Push your changes with `git push origin new-feature`.
 This assumes that `origin` is your fork, not original haikuports repo.
 
-You can change branches with `git checkout branch-name`. Delete branches with `git branch -d branch-name`. Note `-d` will delete the branch only if it has been merged. If you want to scrap your work without merging it, use `-D` instead.
+You can change branches with `git checkout branch-name`. Delete branches with `git branch -d branch-name`. Note `-d` is safe - it will delete the branch only if it has been merged. If you want to scrap your work without merging it, use `-D` instead.
 
 How do I create a pull request (PR)?
 -------
