@@ -18,6 +18,7 @@ cd haikuporter
 cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf # Copy the config file
 lpe ~/config/settings/haikuports.conf # and edit it
 ```
+The instructions on how to edit the haikuports.conf file can be found [here](HaikuPortsConf).
 
 If you ran the above steps in `/boot/home/`, you can then symlink `haikuporter` so that you can run it from anywhere:
 ```
