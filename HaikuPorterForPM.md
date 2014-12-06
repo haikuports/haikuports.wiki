@@ -25,7 +25,7 @@ HaikuPorter itself needs two more things:
 
 For a particular version of a port a build recipe file specifies what packages shall be built for that port and the build recipe provides all required information for that purpose.
 
-More info on build recipes is available at [HaikuPorter/BuildRecipes] and [HaikuPorter/Guidelines].
+More info on build recipes is available at [HaikuPorter/BuildRecipes](HaikuPorter/BuildRecipes) and [HaikuPorter/Guidelines](HaikuPorter/BuildRecipes).
 
 ### Ports and Packages
 
