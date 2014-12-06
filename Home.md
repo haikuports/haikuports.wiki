@@ -28,10 +28,10 @@ ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
 Get Involved
 ------------------------------------
 
- * The HaikuPorts [[MailingList]] is the community forum.
+ * The HaikuPorts [MailingList](MailingList) is the community forum.
  * Follow us and perhaps [join in the porting fun](DevelopmentModel). You'll need a BitBucket account.
 
 Documentation
 ------------------------------------
 
-Haiku has moved to Package Management and HaikuPorter has changed to support that move: [[HaikuPorterForPM]]
+Haiku has moved to Package Management and HaikuPorter has changed to support that move: [HaikuPorterForPM](HaikuPorterForPM)
