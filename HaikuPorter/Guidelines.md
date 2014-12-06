@@ -65,6 +65,10 @@ even if the package's main version is different.
 
 Revisions are used to distinguish different software packages that have the same version. Therefore package revision should be bumped only if the package or it's contents have changed (e.g. changed `PROVIDES` section or binaries built with different flags). Revision should not be bumped if the recipe changed (e.g. added new download locations) but the resulting package is the same.
 
+### Creating directories
+
+When you are creating a directory, always use `mkdir -p`. This way build won't fail if the directory already exists.
+
 Hybrid-aware recipes
 ----------------------------------------
 
