@@ -690,3 +690,8 @@ INSTALL()
 		lib/git-core/git-svn
 }
 ```
+
+Useful links
+------------------------------------------
+
+* [Few tips for creating correct recipe](Guidelines)
