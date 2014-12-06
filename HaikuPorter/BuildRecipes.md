@@ -324,8 +324,10 @@ As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package wor
 #### LICENSE
 * **Type:** Multiline-String, one license per line (empty lines will be ignored)
 * **Purpose:** Defines the applicable licenses for the port.
-* **Required:** No
+* **Required:** Yes
 * **Default:** None
+
+The licenses should either be picked from the list in /system/data/licenses, or provided next to the recipe in a licenses folder as text file for inclusion inside the package. Use the names from http://spdx.org/licenses/ if possible.
 
 #### PACKAGE_GROUPS
 * **Type:** Multiline-String, one group per line.
