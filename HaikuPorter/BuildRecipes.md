@@ -44,7 +44,6 @@ Here's a list of all input environment variables:
  * **$docDir:** The absolute base directory for (non-development) documentation specific to the port being built. Documentation in html- or pdf-format should be put here, manpages should be put into `$manDir`.
  * **$documentationDir:** The absolute base directory underneath of which all documentation should be put. This is not a port-specific directory.
  * **$fontsDir:** The absolute directory for fonts.
- * **$haikuVersion:** The version of Haiku for which the port is being built.
  * **$includeDir:** The absolute directory for header files
  * **$infoDir:** The absolute directory for documentation in `info`-format (which is frowned upon by Haiku ports).
  * **$installDestDir:** An absolute path that shall be prepended to all absolute installation paths (when they are dereferenced, i.e. usually only in the 'INSTALL' function) and should be set as the 'DESTDIR' for 'make install'. This only needs to be done in the HaikuPorts cross building repository.
@@ -472,12 +471,12 @@ PROVIDES="
 	cmd:gawk = $portVersion compat >= 3
 	"
 REQUIRES="
-	haiku >= $haikuVersion
+	haiku
 	"
 BUILD_REQUIRES="
 	"
 BUILD_PREREQUIRES="
-	haiku_devel >= $haikuVersion
+	haiku_devel
 	cmd:gcc
 	cmd:ld
 	cmd:libtoolize
@@ -573,7 +572,7 @@ PROVIDES_svn="
 	"
 
 REQUIRES="
-	haiku >= $haikuVersion
+	haiku
 	curl
 	expat
 	man
@@ -584,23 +583,23 @@ REQUIRES="
 	cmd:nano
 	"
 REQUIRES_arch="
-	haiku >= $haikuVersion
+	haiku
 	git == $portVersion
 	"
 REQUIRES_cvs="
-	haiku >= $haikuVersion
+	haiku
 	git == $portVersion
 	"
 REQUIRES_daemon="
-	haiku >= $haikuVersion
+	haiku
 	git == $portVersion
 	"
 REQUIRES_email="
-	haiku >= $haikuVersion
+	haiku
 	git == $portVersion
 	"
 REQUIRES_svn="
-	haiku >= $haikuVersion
+	haiku
 	git == $portVersion
 	"
 
@@ -613,7 +612,7 @@ BUILD_REQUIRES="
 	cmd:tar
 	"
 BUILD_PREREQUIRES="
-	haiku_devel >= $haikuVersion
+	haiku_devel
 	"
 
 BUILD()
