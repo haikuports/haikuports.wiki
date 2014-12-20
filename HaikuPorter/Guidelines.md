@@ -25,7 +25,7 @@ It shouldn't refer to the package's name, because that's clear when selecting a 
 **Wrong:**
 ```bash
 SUMMARY="
-    Paladin is an open source integrated development environment (IDE)
+    Paladin is an open source integrated development environment (IDE).
 "
 ```
 
