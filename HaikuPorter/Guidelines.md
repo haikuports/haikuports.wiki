@@ -14,6 +14,28 @@ General tips
 --------------------------------
 
 All recipes must follow 80-character lines rule. The only exceptions are checksums and links, as these cannot be broken into lines.
+Recipes name must be lower-case and the package name must not contain dashes ("-"), but use underscores ("_") instead, It should have the format: package_name-vmajor.vmiddle.vminor.recipe, e.g. "cool_app.1.0.2.recipe".
+
+
+### Summary
+
+The summary should be a single line, not exceeding 70 characters in length. It should not end with a full stop.
+It shouldn't refer to the package's name, because that's clear when selecting a package in HaikuDepot.
+
+**Wrong:**
+```bash
+SUMMARY="
+    Paladin is an open source integrated development environment (IDE)
+"
+```
+
+**Right:**
+```bash
+SUMMARY="
+    An open source integrated development environment (IDE)
+"
+```
+
 
 ### Description
 
