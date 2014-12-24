@@ -14,7 +14,7 @@ General tips
 --------------------------------
 
 All recipes must follow 80-character lines rule. The only exceptions are checksums and links, as these cannot be broken into lines.
-Recipes name must be lower-case and the package name must not contain dashes ("-"), but use underscores ("_") instead, It should have the format: package_name-vmajor.vmiddle.vminor.recipe, e.g. "cool_app.1.0.2.recipe".
+Recipes name must be lower-case and the package name must not contain dashes (`-`), but use underscores (`_`) instead, It should have the format: `package_name-vmajor.vmiddle.vminor.recipe`, e.g. `cool_app-1.0.2.recipe`.
 
 
 ### Summary
@@ -24,23 +24,19 @@ It shouldn't refer to the package's name, because that's clear when selecting a 
 
 **Wrong:**
 ```bash
-SUMMARY="
-    Paladin is an open source integrated development environment (IDE).
-"
+SUMMARY="Paladin is an open source integrated development environment (IDE)."
 ```
 
 **Right:**
 ```bash
-SUMMARY="
-    An open source integrated development environment (IDE)
-"
+SUMMARY="An open source integrated development environment (IDE)"
 ```
 
 
 ### Description
 
 Description should explain what the library or application does in more detail, e.g. it can list features.
-It should not be summary just copied over.
+It should be at least 2-3 sentences long.
 
 Lines in descriptions should be ended with `\` character so that text displayed in package manager does not have line breaks in wrong places. Description text should not be indented, as it also breaks text layout.
 
@@ -54,14 +50,14 @@ DESCRIPTION="
 
 **Right:**
 ```bash
-DESCRIPTION="VIGRA stands for \"Vision with Generic Algorithms\". It's an image processing \
-and analysis library that puts its main emphasis on customizable algorithms \
-and data structures. VIGRA is especially strong for multi-dimensional images, \
-because many algorithms (e.g. filters, feature computation, superpixels) are \
-implemented for arbitrary high dimensions. By using template techniques \
-similar to those in the C++ Standard Template Library, you can easily adapt \
-any VIGRA component to the needs of your application, without thereby giving \
-up execution speed."
+DESCRIPTION="VIGRA stands for \"Vision with Generic Algorithms\". It's an \
+image processing and analysis library that puts its main emphasis on \
+customizable algorithms and data structures. VIGRA is especially strong for \
+multi-dimensional images, because many algorithms (e.g. filters, feature \
+computation, superpixels) are implemented for arbitrary high dimensions. \
+By using template techniques similar to those in the C++ Standard Template \
+Library, you can easily adapt any VIGRA component to the needs of your \
+application, without thereby giving up execution speed."
 ```
 
 ### Source directory
