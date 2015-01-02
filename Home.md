@@ -35,3 +35,5 @@ Documentation
 ------------------------------------
 
 Haiku has moved to Package Management and HaikuPorter has changed to support that move: [HaikuPorterForPM](HaikuPorterForPM)
+
+Beginners should read through [https://www.haiku-os.org/articles/gentle_introduction_haikuporter_1](A gentle introduction to Haikuporter) part 1 and [https://www.haiku-os.org/articles/gentle_introduction_haikuporter_2](part 2).
