@@ -57,6 +57,30 @@ What to do if my feature-branch becomes outdated?
 
 Don't merge changes from master using `merge` command because it will create merge commit, and we don't like them ;). `rebase` also lets you to change commits in your history but that is beyond the scope of this tutorial.
 
+How do I make one final commit from many for the pull request (PR)?
+-------
+
+There may be additional changes that need to made after you create your PR, based on the comments, and in such times the PR may span multiple unwanted commits.
+
+Let us go through the situations and options one by one:
+
+1. I made the PR with one commit, now I need to modify it according to the comments.
+    * When you're done with the modifications, you `git add path/to/file/you/modified`.
+      After that, instead of running `git commit`, run `git commit --amend`. This adds your changes to the previous commit.
+      To push that, you will need to specify '-f/--force' option for git push, since you modified the original commit you pushed.
+
+2. I already have multiple commits, and would like to turn them into one.
+  There are multiple ways to achieve this. It is assumed that you have ran `git rebase` before getting to this.
+
+    1. Run `git reset master` followed by a `git commit`, to get all your changes and type a fresh commit message.
+
+    2. If you want to preserve the commit messages of all the commits for some reason, you can use `git reset --hard master`, followed by a `git merge --squash HEAD@{1}`, and then a `git commit` finally.
+
+    3. Something more complex is `git rebase -i master`, which starts an interactive rebase. You can specify what exactly would you like to do with each commit of yours. Typical usecase for a haikuports PR might be:
+    `git rebase -i master`, keep the first commit as is
+        * Mark the rest as fixups by replacing the 'pick' in front of them with 'fixup' or 'f'
+        * Mark the rest as squashes by replacing the 'pick' in front of them with 'squash' or 's'
+
 Useful links
 ---------
 * [Rebasing](http://git-scm.com/book/ch3-6.html)
