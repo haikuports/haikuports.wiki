@@ -165,7 +165,7 @@ The following shell functions are defined by HaikuPorter to make them available 
 #### prepareInstalledDevelLib()
 
 * **usage:** `prepareInstalledDevelLib <libBaseName> [ <soPattern> [ <pattern> ] ]`
-* **purpose:** Moves all libraries matching a given base name from $prefix/lib to $prefix/develop/lib and creates symlinks as required.
+* **purpose:** Symlinks all libraries matching a given base name from `$libDir` to `$developLibDir` if they match the `soPattern` and moves the rest (e.g. static libraries) to $developLibDir.
 * **params:**
     * **libBaseName:** The base name of the library, e.g. "libfoo".
     * **soPattern:** The glob pattern to be used to enumerate the shared library entries. Is appended to `$libDir/${libBaseName}` to form the complete pattern. Defaults to ".so*".
