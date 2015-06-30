@@ -5,10 +5,9 @@ HaikuPorts is a centralized collection of software ported to the [Haiku](http://
 
 HaikuPorter
 ------------------------------------
-
 The HaikuPorter tool is provided to ease the fetching, patching and building of source code. It can be compared to a slim version of [Gentoo Portage](http://www.gentoo.org/main/en/about.xml). Each port contains the Haiku-specific patches to the original source code. It fetches the original source code, applies the Haiku-specific patches, builds the software, and packages it.
 
-Get Started
+Setting Up HaikuPorts
 ------------------------------------
 HaikuPorts installation can be done via the following command sequence:
 ```bash
@@ -19,10 +18,11 @@ lpe ~/config/settings/haikuports.conf # and edit it
 ```
 The instructions on how to edit the haikuports.conf file can be found [here](HaikuPorter:HaikuPortsConf).
 
-If you ran the above steps in `/boot/home/`, you can then symlink `haikuporter` so that you can run it from anywhere:
+If you ran the above steps in `/boot/home/` (aka. `~`), you can then symlink `haikuporter` so that you can run it from anywhere:
 ```
 ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
 ```
+Then you can set up your HaikuPorts tree by running `haikuporter --get`.
 
 Get Involved
 ------------------------------------
