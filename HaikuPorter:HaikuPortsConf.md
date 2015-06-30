@@ -43,7 +43,7 @@ Available Options
 ### TREE_PATH
  * **Type:** String
  * **Contents:** The path to the ports tree containing all the build recipe files. This usually is a checkout of one of these two git-repositories:
-    * [haikuports](https://bitbucket.org/haikuports/haikuports): The main repository of HaikuPorts, packages made available through Haiku's official software repositories are built using this ports tree.
-    * [haikuports.cross](https://bitbucket.org/haikuports/haikuports.cross): The cross-build repository used for bootstrapping Haiku on a new architecture or when an binary incompatible change has been made to an existing architecture. The packages in this ports tree are being cross-compiled.
+    * [haikuports](https://github.com/haikuports/haikuports): The main repository of HaikuPorts, packages made available through Haiku's official software repositories are built using this ports tree.
+    * [haikuports.cross](https://github.com/haikuports/haikuports.cross): The cross-build repository used for bootstrapping Haiku on a new architecture or when an binary incompatible change has been made to an existing architecture. The packages in this ports tree are being cross-compiled.
  * **Required:** Yes
  * **Default:** None

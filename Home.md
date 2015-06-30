@@ -12,13 +12,12 @@ Get Started
 ------------------------------------
 HaikuPorts installation can be done via the following command sequence:
 ```bash
-git clone https://bitbucket.org/haikuports/haikuports.git --depth=10 # Clone the HaikuPorts tree
-git clone https://bitbucket.org/haikuports/haikuporter.git # Clone the HaikuPorter tool
+git clone https://github.com/haikuports/haikuporter.git
 cd haikuporter
 cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf # Copy the config file
 lpe ~/config/settings/haikuports.conf # and edit it
 ```
-The instructions on how to edit the haikuports.conf file can be found [here](https://bitbucket.org/haikuports/haikuports/wiki/HaikuPorter/HaikuPortsConf).
+The instructions on how to edit the haikuports.conf file can be found [here](HaikuPorter:HaikuPortsConf).
 
 If you ran the above steps in `/boot/home/`, you can then symlink `haikuporter` so that you can run it from anywhere:
 ```

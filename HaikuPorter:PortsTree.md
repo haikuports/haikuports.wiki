@@ -15,7 +15,7 @@ Apart from the category folders, each port tree makes us of a `repository` folde
 
 The standard ports tree contains the large collection of ports that produce the packages that can be downloaded from the official Haiku package repositories.
 
-You find HaikuPorter's standard ports tree here: [https://bitbucket.org/haikuports/haikuports](https://bitbucket.org/haikuports/haikuports).
+You find HaikuPorter's standard ports tree here: [https://github.com/haikuports/haikuports](https://bitbucket.org/haikuports/haikuports).
 
 ## The Cross-Build Ports Tree
 
@@ -23,4 +23,4 @@ The cross-build ports tree contains ports that are required for porting Haiku to
 
 The ports in this ports tree still follow the Gentoo's categorization, but their name has been suffixed with `'_bootstrap'` to make it clear that these are cross-compiled packages. There are two exceptions, though: the `binutils` and the `gcc` ports have been suffixed with `'_cross_<architecture>'` in order to clarify that these are the buildtools that implement the cross-build from one architecture to another.
 
-You find HaikuPorter's cross-build ports tree here: [https://bitbucket.org/haikuports/haikuports.cross](https://bitbucket.org/haikuports/haikuports.cross).
+You find HaikuPorter's cross-build ports tree here: [https://github.com/haikuports/haikuports.cross](https://bitbucket.org/haikuports/haikuports.cross).
