@@ -1,11 +1,11 @@
 Welcome to HaikuPorts!
 ===================================
 
-HaikuPorts is a centralized collection of software ported to the [Haiku](http://www.haiku-os.org) platform. Haiku has many API advantages over BeOS and Zeta, including but not limited to better POSIX compatibility. The main goal of this site is to facilitate cooperation towards porting efforts.
+HaikuPorts is a centralized collection of software ported to the [Haiku](https://www.haiku-os.org) platform. Haiku has many API advantages over BeOS and Zeta, including but not limited to better POSIX compatibility. The main goal of this site is to facilitate cooperation towards porting efforts.
 
 HaikuPorter
 ------------------------------------
-The HaikuPorter tool is provided to ease the fetching, patching and building of source code. It can be compared to a slim version of [Gentoo Portage](http://www.gentoo.org/main/en/about.xml). Each port contains the Haiku-specific patches to the original source code. It fetches the original source code, applies the Haiku-specific patches, builds the software, and packages it.
+The HaikuPorter tool is provided to ease the fetching, patching and building of source code. It can be compared to a slim version of [Gentoo Portage](https://www.gentoo.org/main/en/about.xml). Each port contains the Haiku-specific patches to the original source code. It fetches the original source code, applies the Haiku-specific patches, builds the software, and packages it.
 
 Setting Up HaikuPorts
 ------------------------------------
