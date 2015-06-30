@@ -189,7 +189,7 @@ The following shell functions are defined by HaikuPorter to make them available 
 
 ### Environment Variables
 
-These are the global (i.e. one instance per port) environment variables recognized by HaikuPorter:
+These are the global (i.e. one instance per port) environment variables recognized by HaikuPorter-
 
 #### BUILD_PACKAGE_ACTIVATION_PHASE
 * **Type:** String - one of ['BUILD', 'TEST' or 'INSTALL']
