@@ -1,3 +1,5 @@
 Mailing Lists
 ====================================
-The HaikuPorts mailing lists serve for discussion of the ports, and notifications of Git changes. There is a [developer mailing list](http://lists.ports.haiku-files.org/listinfo.cgi/haikuports-devs-ports.haiku-files.org), a [commits mailing list](https://www.freelists.org/list/haikuports-commits) and a [users mailing list](http://lists.ports.haiku-files.org/listinfo.cgi/haikuports-users-ports.haiku-files.org).
+The HaikuPorts mailing lists serve for discussion of the ports, and notifications of Git changes. There is a [users/developers mailing list](https://www.freelists.org/list/haikuports) and a [commits mailing list](https://www.freelists.org/list/haikuports-commits).
+
+Archives of the lists prior to July 1, 2015 can be found at GMANE, separated into the ["users" archive](http://news.gmane.org/gmane.os.haiku.ports.user) and the ["developers" archive](http://blog.gmane.org/gmane.os.haiku.ports.devel).
