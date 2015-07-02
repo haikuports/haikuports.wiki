@@ -163,12 +163,12 @@ HOMEPAGE is a URL to the official website for the package.
 
 ```bash
 SOURCE_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
-CHECKSUM_MD5="95be0501a466e515422cde4af46b2744"
+CHECKSUM_SHA256="f4a245b94124b377d8b49646bf421f9155d36aa7614b6ebf83705d3ffc76eaad"
 ```
 
 SOURCE_URI defines where GNU which 2.20 can be downloaded from.
 
-CHECKSUM_MD5 contains an md5 hash, when you use archive SOURCE_URIs. Haikuporter will generate a warning if this is missing from your .recipe.
+CHECKSUM_SHA256 contains an SHA256 hash, when you use archive SOURCE_URIs. HaikuPorter will generate a warning if this is missing from your .recipe.
 
 ```bash
 REVISION="3"
@@ -292,7 +292,7 @@ DESCRIPTION="GNU which is an utility that is used to find which executable
 
 HOMEPAGE="http://carlo17.home.xs4all.nl/which/"
 SOURCE_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
-CHECKSUM_MD5="95be0501a466e515422cde4af46b2744"
+CHECKSUM_SHA256="f4a245b94124b377d8b49646bf421f9155d36aa7614b6ebf83705d3ffc76eaad"
 REVISION="3"
 LICENSE="GNU GPL v2"
 COPYRIGHT="Free Software Foundation"

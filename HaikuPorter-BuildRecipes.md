@@ -459,7 +459,7 @@ DESCRIPTION="
 	"
 HOMEPAGE="http://www.gnu.org/software/coreutils"
 SOURCE_URI="http://ftp.gnu.org/gnu/gawk/gawk-3.1.8.tar.bz2"
-CHECKSUM_MD5="52b41c6c4418b3226dfb8f82076193bb"
+CHECKSUM_SHA256="5dbc7b2c4c328711337c2aacd09a122c7313122262e3ff034590f014067412b4"
 LICENSE="GNU GPL v3"
 COPYRIGHT="1983-2010 Free Software Foundation, Inc."
 REVISION="2"
@@ -525,15 +525,15 @@ LICENSE="GNU GPL v2"
 COPYRIGHT="2005-2012 Git Authors (see git web site for list)"
 
 SOURCE_URI="http://git-core.googlecode.com/files/git-1.7.10.2.tar.gz"
-CHECKSUM_MD5="2e2ee53243ab8e7cf10f15c5229c3fce"
+CHECKSUM_SHA256="e9e50d0d382183a9327d39334eb65db92852208e1438aab2a9bf8d06ef17b653"
 SOURCE_DIR="$portVersionedName"
 PATCHES="git-1.7.10.2.patch"
 
 SOURCE_URI_2="http://git-core.googlecode.com/files/git-manpages-1.7.10.2.tar.gz"
-CHECKSUM_MD5_2="79bae5456db8366803d28db867892d74"
+CHECKSUM_SHA256_2="c9340fad1f521f3782abca4839d66bfee237f3e931856413561cf1b55fc9d550"
 
 SOURCE_URI_3="http://git-core.googlecode.com/files/git-htmldocs-1.7.10.2.tar.gz"
-CHECKSUM_MD5_3="9c401a36aee40d68f5ca3513818e8f29"
+CHECKSUM_SHA256_3="7f5eb11cf3dd5abb4705fb91f52c78ff4265b2e2eb15948cef311b3e04896d1c"
 
 REVISION="2"
 

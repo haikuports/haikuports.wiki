@@ -156,10 +156,10 @@ SOURCE_URI:
 	# 24 Oct 2013 commit.
 ```
 
-CHECKSUM_MD5:
+CHECKSUM_SHA256:
  * Haikuporter uses this to validate the downloaded sources.
  * It's generally used for source archives, such as where the SOURCE_URI is a .tgz.
- * It is not used for source control repositories, such as where the SOURCE_URI is a git repository.
+ * It's not used for source control repositories, such as where the SOURCE_URI is a git repository.
 
 ARCHITECTURES and SECONDARY_ARCHITECTURES:
  * Used to define which platforms are supported. You can use these for example to set:
