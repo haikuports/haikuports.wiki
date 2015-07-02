@@ -130,9 +130,7 @@ INSTALL()
 
 **Examining the recipe.**
 
-Most of the variables/functions are self-explanatory, please refer to this page for detailed explanation and syntax on most of the variables/functions you will need:
-
-  http://bb.haikuports.org/haikuports/wiki/HaikuPorter/BuildRecipes
+Most of the variables/functions are self-explanatory, please refer to [this page](HaikuPorter-BuildRecipes) for detailed explanation and syntax on most of the variables/functions you will need:
 
 Let's examine some of the definitions and blocks within the recipe:
 
@@ -198,9 +196,7 @@ General notes on the recipe file format:
 projectX-1.2.3.recipe
 ```
 
- * Currently there are bugs that need to be reported and squashed. If something's not working as you think it should, please file a ticket:
-
-http://bb.haikuports.org/haikuporter/issues?status=new&status=open
+ * Currently there are bugs that need to be reported and squashed. If something's not working as you think it should, please [file a ticket](https://github.com/haikuports/haikuports/issues).
 
 
 **Making the recipe work for Project X.**
@@ -211,8 +207,7 @@ The sections in the bare recipe you will generally require. Missing some of thes
 
 Modify the recipe for your project: going through each section, replace the values and code as needed.
 
-For a reference on variables, functions and syntax, refer to:
-  http://bb.haikuports.org/haikuports/wiki/HaikuPorter/BuildRecipes
+For a reference on variables, functions and syntax, refer to [HaikuPorter BuildRecipes](HaikuPorter-BuildRecipes].
 
 While you are learning the ins and outs of Haikuporter, it is suggested that you stick to easily portable software. Figuring out what's wrong in a recipe or project source, what's missing, and how to resolve, are sometimes difficult tasks which are best avoided until you familiarize yourself with the system.
 
