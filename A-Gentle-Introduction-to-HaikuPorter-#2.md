@@ -27,7 +27,7 @@ GNU which is a tool that shows the path to a command. It's handy when you want t
 ```
 ~> which lpe
 /bin/lpe
-~> 
+~>
 ```
 
 We see here that `lpe` can be found in the /bin/ directory.
@@ -48,19 +48,19 @@ Haikuporter is flexible, and can take varied sources to download a package's sou
  * Archive files, like tar.gz or tar.bz2.
 
 ```bash
-SRC_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
+SOURCE_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
 ```
 
  * Git repositories, including specific commit hashtags.
 
 ```bash
-SRC_URI="git://github.com/cherokee/webserver.git#4119ec4e1b6ad29f0115c462d11ac20e36975f53"
+SOURCE_URI="git://github.com/cherokee/webserver.git#4119ec4e1b6ad29f0115c462d11ac20e36975f53"
 	# 24 Oct 2013 commit.
 ```
 
 Check the BuildRecipes page for a full list of supported options, but they include support for URIs like `http://`, `https://`, `ftp://`, `bzr:`, `cvs:`, `fossil:`, `hg:` and `svn:`.
 
-In our example, we'll be using the `SRC_URI` to `which` from the GNU archives above.
+In our example, we'll be using the `SOURCE_URI` to `which` from the GNU archives above.
 
 **Create a base recipe.**
 
@@ -75,7 +75,7 @@ $TREE_PATH/sys-apps/which
 ```
 ~/ports/sys-apps/which> ls *.recipe
 which-2.20.recipe
-~/ports/sys-apps/which> 
+~/ports/sys-apps/which>
 ```
 
 We'll rename this recipe for this exercise:
@@ -84,7 +84,7 @@ We'll rename this recipe for this exercise:
 ~/ports/sys-apps/which> mv which-2.20.recipe which-2.20.recipe.orig
 ~/ports/sys-apps/which> ls *recipe*
 which-2.20.recipe.orig
-~/ports/sys-apps/which> 
+~/ports/sys-apps/which>
 ```
 
 Great, now, in any editor, edit the new file:
@@ -101,7 +101,7 @@ Let's take our base recipe, from the previous article as the starting point:
 SUMMARY="ProjectX."
 DESCRIPTION="ProjectX description."
 HOMEPAGE="http://projectX"
-SRC_URI="git://projectX/projectX.git"
+SOURCE_URI="git://projectX/projectX.git"
 REVISION="1"
 LICENSE="GNU GPL v2"
 COPYRIGHT="<copyright notice>"
@@ -115,18 +115,18 @@ PROVIDES="
 REQUIRES="
         haiku >= $haikuVersion
         "
-        
+
 BUILD_REQUIRES="
         haiku_devel
         "
-        
+
 #PATCHES="
 #	"
 
 BUILD()
-{	
+{
 	./autogen.sh
-	runConfigure ./configure	
+	runConfigure ./configure
 	make $jobArgs
 }
 
@@ -162,13 +162,13 @@ HOMEPAGE="http://carlo17.home.xs4all.nl/which/"
 HOMEPAGE is a URL to the official website for the package.
 
 ```bash
-SRC_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
+SOURCE_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
 CHECKSUM_MD5="95be0501a466e515422cde4af46b2744"
 ```
 
-SRC_URI defines where GNU which 2.20 can be downloaded from.
+SOURCE_URI defines where GNU which 2.20 can be downloaded from.
 
-CHECKSUM_MD5 contains an md5 hash, when you use archive SRC_URIs. Haikuporter will generate a warning if this is missing from your .recipe.
+CHECKSUM_MD5 contains an md5 hash, when you use archive SOURCE_URIs. Haikuporter will generate a warning if this is missing from your .recipe.
 
 ```bash
 REVISION="3"
@@ -237,7 +237,7 @@ BUILD_PREREQUIRES here defines that:
 PATCHES="which-2.20.patch"
 ```
 
-PATCHES defines which patch(es) to apply to the sources downloaded via SRC_URI.
+PATCHES defines which patch(es) to apply to the sources downloaded via SOURCE_URI.
 
 Take a moment to peruse this patch file, located at **$TREE_PATH/sys-apps/which/patches/which-2.20.patch**. While writing patches in the context of haikuporter will be covered later in this series, for now just note that it's a standard set of diffs.
 
@@ -291,7 +291,7 @@ DESCRIPTION="GNU which is an utility that is used to find which executable
 "
 
 HOMEPAGE="http://carlo17.home.xs4all.nl/which/"
-SRC_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
+SOURCE_URI="http://ftp.gnu.org/gnu/which/which-2.20.tar.gz"
 CHECKSUM_MD5="95be0501a466e515422cde4af46b2744"
 REVISION="3"
 LICENSE="GNU GPL v2"
@@ -307,7 +307,7 @@ PROVIDES="
 REQUIRES="
         haiku >= $haikuVersion
 "
-   
+
 BUILD_REQUIRES="
 "
 
@@ -316,7 +316,7 @@ BUILD_PREREQUIRES="
         cmd:gcc
         cmd:make
 "
-        
+
 PATCHES="which-2.20.patch"
 
 BUILD()
@@ -405,7 +405,7 @@ checking for gcc... gcc
 checking for C compiler default output file name... conftest
 checking whether the C compiler works... yes
 checking whether we are cross compiling... no
-checking for suffix of executables... 
+checking for suffix of executables...
 checking for suffix of object files... o
 checking whether we are using the GNU C compiler... yes
 checking whether gcc accepts -g... yes
@@ -572,7 +572,7 @@ waiting for build package which_source-2.20-3 to be deactivated
 cleaning chroot folder
 grabbing which-2.20-3-x86_gcc2.hpkg and putting it into /boot/home/src/haikuports/packages
 grabbing which_source-2.20-3-source.hpkg and putting it into /boot/home/src/haikuports/packages
-~/ports/sys-apps/which> 
+~/ports/sys-apps/which>
 ```
 
 If all goes well, you should see a similar output to the above. At the end, you will see that two packages are generated: the package itself, and the source package. You can confirm they're in the right place:
@@ -581,7 +581,7 @@ If all goes well, you should see a similar output to the above. At the end, you 
 ~/ports/sys-apps/which> ls -l ~/ports/packages/which*
 -rw-r--r-- 1 user root 139250 2013-11-22 16:57 /boot/home/ports/packages/which_source-2.20-3-source.hpkg
 -rw-r--r-- 1 user root  26179 2013-11-22 16:57 /boot/home/ports/packages/which-2.20-3-x86_gcc2.hpkg
-~/ports/sys-apps/which> 
+~/ports/sys-apps/which>
 ```
 
 Note that within your haikuports directory, the **packages** directory contains the packages you've built.
@@ -595,7 +595,7 @@ In order to install the package, we move to the package to your **/home/config/p
 /> cd /tmp
 /tmp> cp ~/src/haikuports/packages/which-2.20-3-x86_gcc2.hpkg .
 /tmp> mv which-2.20-3-x86_gcc2.hpkg ~/config/packages/
-/tmp> 
+/tmp>
 ```
 
 Why did we copy to /tmp before moving? Please note the following information from bonefish (thanks!), regarding how the Haiku packaging system detects and installs packages. This explains why it is better to move the packages from the system drive, rather than copy them.

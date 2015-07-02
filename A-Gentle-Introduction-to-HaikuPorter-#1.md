@@ -92,7 +92,7 @@ In the next section, we'll show a sample bare recipe, which can be used to build
 SUMMARY="ProjectX."
 DESCRIPTION="ProjectX description."
 HOMEPAGE="http://projectX"
-SRC_URI="git://projectX/projectX.git"
+SOURCE_URI="git://projectX/projectX.git"
 REVISION="1"
 LICENSE="GNU GPL v2"
 COPYRIGHT="<copyright notice>"
@@ -146,20 +146,20 @@ LICENSE:
  * The LICENSE *must* be specified in the proper format. Any other strings will cause an error.
  * If you run haikuporter with the -S argument, it will output a list of valid licenses when erroring.
 
-SRC_URI:
+SOURCE_URI:
  * A link to download the file.
  * This can be common URIs such as http, https, git, gits. Git URIs should point to a specific commit hashtag within the git repo.
  * Here is an example for cherokee, which uses a specific commit rather than the latest in the git repo:
 
 ```bash
-	SRC_URI="git://github.com/cherokee/webserver.git#4119ec4e1b6ad29f0115c462d11ac20e36975f53"
+	SOURCE_URI="git://github.com/cherokee/webserver.git#4119ec4e1b6ad29f0115c462d11ac20e36975f53"
 	# 24 Oct 2013 commit.
 ```
 
 CHECKSUM_MD5:
  * Haikuporter uses this to validate the downloaded sources.
- * It's generally used for source archives, such as where the SRC_URI is a .tgz.
- * It is not used for source control repositories, such as where the SRC_URI is a git repository.
+ * It's generally used for source archives, such as where the SOURCE_URI is a .tgz.
+ * It is not used for source control repositories, such as where the SOURCE_URI is a git repository.
 
 ARCHITECTURES and SECONDARY_ARCHITECTURES:
  * Used to define which platforms are supported. You can use these for example to set:

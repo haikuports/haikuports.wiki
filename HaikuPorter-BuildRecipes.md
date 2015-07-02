@@ -243,15 +243,15 @@ The following set of environment variables exists for each defined source archiv
 * **Required:** No
 * **Default:** None
 
-#### SRC_FILENAME
+#### SOURCE_FILENAME
 * **Type:** String
 * **Purpose:** Can be used to specify a local filename for the source archive. This is useful if the URLs from where the source is fetched doesn't provide a proper filename (e.g. `http://sw.example.org/cool-stuff-1.3/download`).
 * **Required:** No
 * **Default:** None
 
-#### SRC_URI
+#### SOURCE_URI
 * **Type:** String
-* **Purpose:** Specify one or more URIs for downloading the respective source archive from. SRC_URI can provide more than one URIs (one per line), all of which are expected to provide exactly the same file. If a port requires more than one source archives, it has to provide the URIs for the second archive in SRC_URI_2.
+* **Purpose:** Specify one or more URIs for downloading the respective source archive from. SOURCE_URI can provide more than one URIs (one per line), all of which are expected to provide exactly the same file. If a port requires more than one source archives, it has to provide the URIs for the second archive in SOURCE_URI_2.
 * **Required:** Yes
 * **Default:** None
 * URI-Types for Download: The following URI-types are supported for downloading source archives - plain files (which do not need to be unpacked) must be marked with a '`#noarchive`'-suffix:
@@ -458,7 +458,7 @@ DESCRIPTION="
 	few lines of code.
 	"
 HOMEPAGE="http://www.gnu.org/software/coreutils"
-SRC_URI="http://ftp.gnu.org/gnu/gawk/gawk-3.1.8.tar.bz2"
+SOURCE_URI="http://ftp.gnu.org/gnu/gawk/gawk-3.1.8.tar.bz2"
 CHECKSUM_MD5="52b41c6c4418b3226dfb8f82076193bb"
 LICENSE="GNU GPL v3"
 COPYRIGHT="1983-2010 Free Software Foundation, Inc."
@@ -524,15 +524,15 @@ HOMEPAGE="http://git-scm.com/"
 LICENSE="GNU GPL v2"
 COPYRIGHT="2005-2012 Git Authors (see git web site for list)"
 
-SRC_URI="http://git-core.googlecode.com/files/git-1.7.10.2.tar.gz"
+SOURCE_URI="http://git-core.googlecode.com/files/git-1.7.10.2.tar.gz"
 CHECKSUM_MD5="2e2ee53243ab8e7cf10f15c5229c3fce"
 SOURCE_DIR="$portVersionedName"
 PATCHES="git-1.7.10.2.patch"
 
-SRC_URI_2="http://git-core.googlecode.com/files/git-manpages-1.7.10.2.tar.gz"
+SOURCE_URI_2="http://git-core.googlecode.com/files/git-manpages-1.7.10.2.tar.gz"
 CHECKSUM_MD5_2="79bae5456db8366803d28db867892d74"
 
-SRC_URI_3="http://git-core.googlecode.com/files/git-htmldocs-1.7.10.2.tar.gz"
+SOURCE_URI_3="http://git-core.googlecode.com/files/git-htmldocs-1.7.10.2.tar.gz"
 CHECKSUM_MD5_3="9c401a36aee40d68f5ca3513818e8f29"
 
 REVISION="2"

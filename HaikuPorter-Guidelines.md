@@ -68,11 +68,11 @@ Most sources when unpacked are in directory named <port name>-<port version>. Th
 
 ### Archive name
 
-Our policy specifies that all archives' names should be in <port name>-<port version> format. Again, most packages are named like that. For those that are not, use `SRC_FILENAME` attribute.
+Our policy specifies that all archives' names should be in <port name>-<port version> format. Again, most packages are named like that. For those that are not, use `SOURCE_FILENAME` attribute.
 
 ### $portName variable
 
-Be careful when using `$portName` variable in attributes like `SRC_FILENAME`, `SOURCE_DIR` or `PATCHES`. `$portName` contains secondary architecture suffix, so when hybrid package is built it becomes <port name>_<architecture>. This is not a problem when package does not declare `SECONDARY_ARCHITECTURES`.
+Be careful when using `$portName` variable in attributes like `SOURCE_FILENAME`, `SOURCE_DIR` or `PATCHES`. `$portName` contains secondary architecture suffix, so when hybrid package is built it becomes <port name>_<architecture>. This is not a problem when package does not declare `SECONDARY_ARCHITECTURES`.
 
 ### Tools package
 
