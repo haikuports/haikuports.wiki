@@ -3,7 +3,7 @@ So you want to learn how to use Haikuporter and write recipes, eh?
 
 **About this series.**
 
-This is a series of tutorial articles on using Haikuporter. I'm aiming to post articles on a bi-weekly-to-monthly basis.
+This is a series of tutorial articles on using Haikuporter.
 
 I hope that this series will aid others who don't consider themselves hardcore developers, but would like to get into Haikuporter. It's a great way to contribute, experiment with software, and doesn't require in-depth knowledge of coding in many cases.
 
