@@ -31,9 +31,9 @@ Some background on the author: I am by no means a developer, nor am I someone ve
 
 **Credits.**
 
-This series could not have been written without the help of PulkoMandy, who has always been patient and thorough when answering my hundreds--if not thousands--of questions... so thanks muchly PulkoMandy! :)
+This series could not have been written without the help of @PulkoMandy, who has always been patient and thorough when answering my hundreds--if not thousands--of questions... so thanks muchly @PulkoMandy! :)
 
-Also thanks to diver who has similarly, been a source of much information over the years, and has encouraged me to write this series.
+Also thanks to @diversys who has similarly, been a source of much information over the years, and has encouraged me to write this series.
 
 
 ... Enough waffle---let's get into the wonderful world of Haikuporter!
