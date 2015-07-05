@@ -27,7 +27,7 @@ Get Involved
 ------------------------------------
 
  * The HaikuPorts [MailingList](MailingList) is the community forum.
- * Follow us and perhaps [join in the porting fun](DevelopmentModel). You'll need a BitBucket account.
+ * Follow us and perhaps [join in the porting fun](DevelopmentModel). You'll need a GitHub account.
 
 Documentation
 ------------------------------------
