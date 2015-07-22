@@ -17,6 +17,34 @@ All recipes must follow 80-character lines rule. The only exceptions are checksu
 Recipes name must be lower-case and the package name must not contain dashes (`-`), but use underscores (`_`) instead, It should have the format: `package_name-vmajor.vmiddle.vminor.recipe`, e.g. `cool_app-1.0.2.recipe`.
 
 
+### Ordering
+The correct ordering of the variables inside the recipe is as follows:
+```
+SUMMARY
+DESCRIPTION
+HOMEPAGE
+COPYRIGHT
+LICENSE
+REVISION
+SOURCE_URI
+CHECKSUM_SHA256
+SOURCE_DIR
+PATCHES
+
+PROVIDES
+REQUIRES
+
+PROVIDES_devel
+REQUIRES_devel
+
+BUILD_REQUIRES
+BUILD_PREREQUIRES
+
+BUILD()
+
+INSTALL()
+```
+
 ### Summary
 
 The summary should be a single line, not exceeding 70 characters in length. It should not end with a full stop.
