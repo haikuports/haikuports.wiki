@@ -46,6 +46,8 @@ BUILD_PREREQUIRES
 BUILD()
 
 INSTALL()
+
+TEST()
 ```
 
 ### Summary
