@@ -95,13 +95,13 @@ application, without thereby giving up execution speed."
 
 ### Source directory
 
-Most sources when unpacked are in directory named <port name>-<port version>. This is default setting for HaikuPorter and if that is the case with package you are porting, you do not need to specify source directory explicitly. However, in other cases you should use `SOURCE_DIR` attribute and specify directory there, instead of using `cd`.
+Most sources when unpacked are in directory named \<port name\>-\<port version\>. This is default setting for HaikuPorter and if that is the case with package you are porting, you do not need to specify source directory explicitly. However, in other cases you should use `SOURCE_DIR` attribute and specify directory there, instead of using `cd`.
 
 **NOTE:** Sometimes using `cd` in your recipes is necessary. It is unallowed only when used to navigate to package's main directory.
 
 ### Archive name
 
-Our policy specifies that all archives' names should be in <port name>-<port version> format. Again, most packages are named like that. For those that are not, use `SOURCE_FILENAME` attribute.
+Our policy specifies that all archives' names should be in \<port name\>-\<port version\> format. Again, most packages are named like that. For those that are not, use `SOURCE_FILENAME` attribute.
 
 ### $portName variable
 
