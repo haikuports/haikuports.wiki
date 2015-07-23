@@ -109,7 +109,7 @@ Be careful when using `$portName` variable in attributes like `SOURCE_FILENAME`,
 
 ### Tools package
 
-Some libraries like *tiff* or *glew* distribute additional tools. These programs should be built only for main architecture and distributed in package which name has `_tools` suffix.
+Some libraries like *tiff* or *glew* distribute additional tools. These programs should be built only for the main architecture (unless the whole package can only be built for a secondary architecture) and distributed in package which name has `_tools` suffix.
 
 ### Versions
 
@@ -132,4 +132,4 @@ Hybrid-aware recipes
 
 ### Build tools
 
-When building hybrid package tools for right architecture must be used. To achieve that use `$secondaryArchSuffix` variable. Tools for different architectures cannot be mixed. You have to use it for compiler (e.g. `gcc`), linker (e.g. `ld`) and config tools (e.g. `pkg_config`, `sdl_config`). Forgetting to do that can result in *library missing* or *missing symbol* errors.
+When building hybrid package tools for right architecture must be used. To achieve that use `$secondaryArchSuffix` variable. Tools for different architectures cannot be mixed. You have to use it for compiler (e.g. `gcc`), linker (e.g. `ld`), config tools (e.g. `pkg_config`, `sdl_config`) and libraries. Forgetting to do that can result in *library missing* or *missing symbol* errors.
