@@ -189,7 +189,7 @@ REQUIRES:
 
 General notes on the recipe file format:
 
- * # denotes a comment, which can be used in most places. Note how the PATCHES block is currently commented out in the bare recipe.
+ * `#` denotes a comment, which can be used in most places. Note how the PATCHES block is currently commented out in the bare recipe.
 
  * Recipe names: they should follow the format:
 ```bash
