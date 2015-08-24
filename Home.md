@@ -24,7 +24,7 @@ If you ran the above steps in `/boot/home/` (aka. `~`), you can then symlink `ha
 ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
 ```
 
-Tip:
+Tips:
 ------------------------------------
 Put this into your `~/config/settings/profile` to search for a string in all recipes/patches with "inrecipe {searchstring}" or "inpatches {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`):
 ```
