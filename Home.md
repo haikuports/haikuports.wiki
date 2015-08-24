@@ -26,10 +26,10 @@ ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
 
 Tip:
 ------------------------------------
-Put this into your `~/config/settings/profile` to search for a string in all recipes with "inrecipe {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`):
+Put this into your `~/config/settings/profile` to search for a string in all recipes/patches with "inrecipe {searchstring}" or "inpatches {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`):
 ```
-function inrecipe { grep -n $1 /path/to/your/haikuports/*/*/*.recipe; }
-export -f inrecipe
+function inrecipe() { grep -n $1 /path/to/your/haikuports/*/*/*.recipe; }
+function inpatches() { grep -ni $1 /path/to/your/haikuports/*/*/patches/*; }
 alias hp="haikuporter -S -j8 --get-dependencies --no-source-packages"
 ```
 Get Involved
