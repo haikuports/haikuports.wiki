@@ -299,11 +299,11 @@ As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package wor
 #### COPYRIGHT
 * **Type:** Multiline-String, one copyright per line, each starting with a year (empty lines will be ignored).
 * **Purpose:** Specifies the copyright(s) on this port.
-* **Required:** No
+* **Required:** Yes
 * **Default:** `""`
 
 #### DESCRIPTION
-* **Type:** Multiline-String (empty lines at the beginning and end will be ignored).
+* **Type:** Multiline-String (empty lines at the beginning and end will be ignored, use `\` to wrap lines).
 * **Purpose:** Provides a detailed description of the port. If a port provides more than one package, they usually share the description.
 * **Required:** Yes
 * **Default:** None
