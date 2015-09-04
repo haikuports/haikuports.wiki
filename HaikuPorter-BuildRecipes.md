@@ -231,7 +231,7 @@ The following set of environment variables exists for each defined source archiv
 * **Required:** Yes, unless the port does not use a source archive (for instance when the sources are fetched from a version control repository).
 * **Default:** None
 
-#### PATCHES *(deprecated)*
+#### PATCHES
 * **Type:** String
 * **Purpose:** Specify one or more patch files to be applied to the sources of this port. This is deprecated in favour of making use of the implicit git repository that is created for ports using a source archive (and the corresponding patchset).
 * **Required:** No
