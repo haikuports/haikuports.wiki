@@ -18,7 +18,7 @@ Recipes name must be lower-case and the package name must not contain dashes (`-
 
 
 ### Ordering
-The correct ordering of the variables inside the recipe is as follows:
+The correct ordering and spacing of the variables inside the recipe is as follows:
 ```
 SUMMARY
 DESCRIPTION
