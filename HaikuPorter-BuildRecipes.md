@@ -237,6 +237,12 @@ The following set of environment variables exists for each defined source archiv
 * **Required:** No
 * **Default:** None
 
+#### ADDITIONAL_FILES
+* **Type:** String
+* **Purpose:** Specify one or more additional files (or directories) to be made available at "$portDir/additional-files" when building the port. The names supplied here are relative to the additional-files directory of the port. Examples would be RDEF files or post install scripts not provided via the patchset.
+* **Required:** No
+* **Default:** None
+
 #### SOURCE_DIR
 * **Type:** String
 * **Purpose:** Specify the subdirectory where the sources are after the source archive has been unpacked. Most ports should use `'$portVersionedName'`, as that seems to be the most popular way of archiving the sources. If a port pulls in a large source archive but only uses a subdirectory of that itself, the relative path to that subdirectory can be specified here (e.g. for gcc 2 `'$portVersionedName/legacy/gcc'` is used). Only the content of the given subdirectory ends up in the source package for the port. When HaikuPorter invokes any of the shell functions provided by the recipe, it will set the current working directory to the source directory.
