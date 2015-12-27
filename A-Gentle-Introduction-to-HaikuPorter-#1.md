@@ -92,17 +92,17 @@ In the next section, we'll show a sample bare recipe, which can be used to build
 SUMMARY="ProjectX."
 DESCRIPTION="ProjectX description."
 HOMEPAGE="http://projectX"
-SOURCE_URI="git://projectX/projectX.git"
-REVISION="1"
-LICENSE="GNU GPL v2"
 COPYRIGHT="<copyright notice>"
+LICENSE="GNU GPL v2"
+REVISION="1"
+SOURCE_URI="git://projectX/projectX.git"
+#PATCHES=""
 
 ARCHITECTURES="x86 x86_gcc2"
 
 PROVIDES="
 	projectX = $portVersion
 	"
-
 REQUIRES="
         haiku >= $haikuVersion
         "
@@ -110,9 +110,6 @@ REQUIRES="
 BUILD_REQUIRES="
         haiku_devel
         "
-
-#PATCHES="
-#	"
 
 BUILD()
 {
@@ -161,28 +158,28 @@ CHECKSUM_SHA256:
 
 ARCHITECTURES and SECONDARY_ARCHITECTURES:
  * Used to define which platforms are supported. You can use these for example to set:
- * gcc2h/gcc4h compatible, but not PPC:
+   * gcc2h/gcc4h compatible, but not PPC:
 ```bash
 ARCHITECTURES="x86_gcc2 x86 !ppc"
 ```
 
- * gcc4 only.
+   * gcc4 only.
 ```bash
 ARCHITECTURES="x86"
 ```
 
- * gcc2 only.
+   * gcc2 only.
 ```bash
 ARCHITECTURES="x86_gcc2"
 ```
 
- * gcc2h or gcc4 or gcc4h, building with gcc4.
+   * gcc2h or gcc4 or gcc4h, building with gcc4.
 ```bash
 ARCHITECTURES="x86_gcc2 x86"
 SECONDARY_ARCHITECTURES="x86"
 ```
 
- * ... or any other architectural mix you fancy.
+   * ... or any other architectural mix you fancy.
 
 REQUIRES:
  * The old BEP system used DEPEND, which is now akin to REQUIRES.
