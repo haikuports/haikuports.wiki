@@ -94,6 +94,14 @@ Library, you can easily adapt any VIGRA component to the needs of your \
 application, without thereby giving up execution speed."
 ```
 
+### Source URI
+
+Although 80-character limit rule does not apply to links, it is preferred for them to follow it.
+For example, sourceforge.net links can get pretty long, so sourceforge offers alternative link format for file downloads:
+```
+http://prdownloads.sf.net/<project-name>/<file-name>
+```
+
 ### Source directory
 
 Most sources when unpacked are in directory named \<port name\>-\<port version\>. This is default setting for HaikuPorter and if that is the case with package you are porting, you do not need to specify source directory explicitly. However, in other cases you should use `SOURCE_DIR` attribute and specify directory there, instead of using `cd`.
