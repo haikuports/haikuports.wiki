@@ -273,8 +273,3 @@ runConfigure ./configure
 ```
 
 If your game doesn't use Autoconf you must modify the installation parameters. Take a look at $appsDir, $binDir, $manDir, $libDir, $includeDir, $dataDir, $fontsDir in [HaikuPorter-BuildRecipes](HaikuPorter-BuildRecipes)
-
-It keeps looking for -lm, where is that and how do I make that go away?
------------------------------------------------------------------------
-
-Same as with pthread, Haiku provides math funtcions in `libroot.so` whereas many UNIX systems provide it in `libm.so`. Change your build system like we pointed in the pthread question.
