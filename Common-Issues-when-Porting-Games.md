@@ -166,7 +166,7 @@ How do I add an application icon?
 
 Haiku handles application icon via resource files that are embedded into the executable. On the other hand, Linux icons are defined via Desktop files which is quite different.
 
-First, open your game icon with Icon-O-Matic or create a new icon. Then, you must save your icon as HVIF RDEF. Create a folder called `additional-files` inside your recipe folder. Create a file called `mygame.rdef`. Open RDEF with your favourite text editor. You should put something like this:
+First, open your game icon with Icon-O-Matic or create a new icon. Then, you must save your icon as HVIF RDEF. Create a folder called `additional-files` inside your recipe folder. Create a file called `mygame.rdef`. Later, you have to declare that file by adding the line `ADDITIONAL_FILES="mygame.rdef"` to the recipe. Open RDEF with your favourite text editor. You should put something like this:
 
 ```
 resource app_flags B_SINGLE_LAUNCH | B_ARGV_ONLY;
