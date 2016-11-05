@@ -137,3 +137,4 @@ Create new recipes for the latest available releases of:
 * sci-mathematics/mlucas http://hogranch.com/mayer/README.html
 * sci-mathematics/glucas https://sourceforge.net/projects/glucas/
 * sci-mathematics/msieve https://sourceforge.net/projects/msieve/
+* net-libs/libproxy https://github.com/libproxy/libproxy
