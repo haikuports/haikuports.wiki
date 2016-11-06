@@ -138,3 +138,4 @@ Create new recipes for the latest available releases of:
 * sci-mathematics/glucas https://sourceforge.net/projects/glucas/
 * sci-mathematics/msieve https://sourceforge.net/projects/msieve/
 * net-libs/libproxy https://github.com/libproxy/libproxy
+* games-emulation/hatari http://hatari.tuxfamily.org/download.html
