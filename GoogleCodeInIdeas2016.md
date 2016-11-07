@@ -100,6 +100,7 @@ Create new recipes for the latest available releases of:
 * media-video/cclive http://cclive.sourceforge.net/
 * net-p2p/freenet https://freenetproject.org/
 * www-servers/varnish https://www.varnish-cache.org/
+* www-client/qutebrowser https://www.qutebrowser.org/
 * net-dns/dnsmasq http://www.thekelleys.org.uk/dnsmasq/doc.html
 * net-dns/ddclient http://ddclient.sourceforge.net/
 * net-dns/inadyn https://github.com/troglobit/inadyn
@@ -115,6 +116,7 @@ Create new recipes for the latest available releases of:
 * dev-libs/libslz http://1wt.eu/projects/libslz
 * net-voip/linphone https://www.linphone.org/
 * net-voip/ekiga https://ekiga.im/
+* net-voip/twinkle http://twinkle.dolezel.info/
 * net-im/prosody https://prosody.im/
 * net-im/coturn https://github.com/coturn/coturn
 * app-text/ghostscript-gpl http://ghostscript.com/
@@ -130,6 +132,7 @@ Create new recipes for the latest available releases of:
 * media-gfx/gifsicle http://www.lcdf.org/~eddietwo/gifsicle/
 * media-gfx/png2ico http://winterdrache.de/freeware/png2ico/
 * media-gfx/icoutils http://nongnu.org/icoutils/
+* media-libs/libpgf http://www.libpgf.org/
 * media-gfx/iec16022 https://datenfreihafen.org/projects/iec16022.html
 * media-libs/prison https://projects.kde.org/projects/kdesupport/prison
 * media-libs/libdmtx http://libdmtx.sourceforge.net/
@@ -139,3 +142,4 @@ Create new recipes for the latest available releases of:
 * sci-mathematics/msieve https://sourceforge.net/projects/msieve/
 * net-libs/libproxy https://github.com/libproxy/libproxy
 * games-emulation/hatari http://hatari.tuxfamily.org/download.html
+* dev-util/eric http://eric-ide.python-projects.org/
