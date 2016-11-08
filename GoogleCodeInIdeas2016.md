@@ -63,6 +63,7 @@ Create new recipes for the latest available releases of:
 * media-video/flvstreamer https://savannah.nongnu.org/projects/flvstreamer/
 * media-video/dvdstyler http://www.dvdstyler.org/
 * media-video/dvdauthor http://dvdauthor.sourceforge.net/
+* app-cdr/dvdisaster http://dvdisaster.net/
 * media-video/devedeng http://www.rastersoft.com/programas/devede.html
 * media-video/mkvtoolnix https://mkvtoolnix.download/
 * media-video/makemkv http://www.makemkv.com/
@@ -102,10 +103,16 @@ Create new recipes for the latest available releases of:
 * www-servers/varnish https://www.varnish-cache.org/
 * www-client/qutebrowser https://www.qutebrowser.org/
 * net-dns/dnsmasq http://www.thekelleys.org.uk/dnsmasq/doc.html
+* net-dns/bind https://www.isc.org/downloads/bind/
+* net-dns/knot https://www.knot-dns.cz/
+* net-dns/maradns http://maradns.samiam.org/
+* net-dns/unbound https://unbound.net/
+* net-dns/pdns https://www.powerdns.com/
 * net-dns/ddclient http://ddclient.sourceforge.net/
 * net-dns/inadyn https://github.com/troglobit/inadyn
 * net-dns/yaddns https://yaddns.github.io/
 * net-dns/ddns3-client http://ddns.nu/
+* dev-libs/libdnet https://github.com/dugsong/libdnet
 * net-analyzer/ssldump http://ssldump.sourceforge.net/
 * net-analyzer/nmap https://nmap.org/
 * net-analyzer/nmapsi http://www.nmapsi4.org/
@@ -114,6 +121,7 @@ Create new recipes for the latest available releases of:
 * sys-apps/ethtool https://www.kernel.org/pub/software/network/ethtool/
 * app-arch/lrzip https://github.com/ckolivas/lrzip
 * dev-libs/libslz http://1wt.eu/projects/libslz
+* app-libs/libmspack http://www.cabextract.org.uk/libmspack/
 * net-voip/linphone https://www.linphone.org/
 * net-voip/ekiga https://ekiga.im/
 * net-voip/twinkle http://twinkle.dolezel.info/
@@ -136,6 +144,7 @@ Create new recipes for the latest available releases of:
 * media-gfx/iec16022 https://datenfreihafen.org/projects/iec16022.html
 * media-libs/prison https://projects.kde.org/projects/kdesupport/prison
 * media-libs/libdmtx http://libdmtx.sourceforge.net/
+* sci-mathematics/calc http://www.isthe.com/chongo/tech/comp/calc/
 * sci-mathematics/gimps http://www.mersenne.org/download/#source
 * sci-mathematics/mlucas http://hogranch.com/mayer/README.html
 * sci-mathematics/glucas https://sourceforge.net/projects/glucas/
@@ -143,3 +152,4 @@ Create new recipes for the latest available releases of:
 * net-libs/libproxy https://github.com/libproxy/libproxy
 * games-emulation/hatari http://hatari.tuxfamily.org/download.html
 * dev-util/eric http://eric-ide.python-projects.org/
+* app-misc/gcalcli https://github.com/insanum/gcalcli
