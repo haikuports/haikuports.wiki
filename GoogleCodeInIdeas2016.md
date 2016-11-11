@@ -158,4 +158,4 @@ Create new recipes for the latest available releases of:
 * sci-geosciences/mapcode http://www.mapcode.com/
 * net-libs/libbitcoinconsensus https://bitcoincore.org/
 * net-libs/libblkmaker https://github.com/bitcoin/libblkmaker
-* x11-misc/xsynergy http://www.volker-lanz.de/en/software/qsynergy/
+* x11-misc/qsynergy https://sourceforge.net/projects/qsynergy/
