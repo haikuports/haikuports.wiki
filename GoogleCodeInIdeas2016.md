@@ -155,6 +155,10 @@ Create new recipes for the latest available releases of:
 * dev-util/eric http://eric-ide.python-projects.org/
 * app-misc/gcalcli https://github.com/insanum/gcalcli
 * app-misc/pcalendar http://linuxorg.sourceforge.net/
+* dev-libs/libical https://libical.github.io/libical/
 * sci-geosciences/mapcode http://www.mapcode.com/
 * net-libs/libbitcoinconsensus https://bitcoincore.org/
 * net-libs/libblkmaker https://github.com/bitcoin/libblkmaker
+* net-dialup/lrzsz https://ohse.de/uwe/software/lrzsz.html
+* net-dialup/minicom http://alioth.debian.org/projects/minicom
+* net-dialup/cutecom http://cutecom.sourceforge.net/
