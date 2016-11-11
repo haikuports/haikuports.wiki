@@ -58,6 +58,7 @@ Create new recipes for the latest available releases of:
 * media-sound/shairplay https://github.com/juhovh/shairplay
 * media-sound/lilypond http://lilypond.org/
 * media-sound/denemo http://denemo.org/
+* media-sound/fmit https://gillesdegottex.github.io/fmit
 * media-sound/musescore https://musescore.org/
 * media-sound/sonic-pi http://sonic-pi.net/
 * media-video/flvstreamer https://savannah.nongnu.org/projects/flvstreamer/
@@ -153,3 +154,8 @@ Create new recipes for the latest available releases of:
 * games-emulation/hatari http://hatari.tuxfamily.org/download.html
 * dev-util/eric http://eric-ide.python-projects.org/
 * app-misc/gcalcli https://github.com/insanum/gcalcli
+* app-misc/pcalendar http://linuxorg.sourceforge.net/
+* sci-geosciences/mapcode http://www.mapcode.com/
+* net-libs/libbitcoinconsensus https://bitcoincore.org/
+* net-libs/libblkmaker https://github.com/bitcoin/libblkmaker
+* x11-misc/xsynergy http://www.volker-lanz.de/en/software/qsynergy/
