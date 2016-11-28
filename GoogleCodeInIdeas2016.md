@@ -63,7 +63,6 @@ Create new recipes for the latest available releases of:
 * media-sound/sonic-pi http://sonic-pi.net/
 * media-video/flvstreamer https://savannah.nongnu.org/projects/flvstreamer/
 * media-video/dvdstyler http://www.dvdstyler.org/
-* media-video/dvdauthor http://dvdauthor.sourceforge.net/
 * app-cdr/dvdisaster http://dvdisaster.net/
 * media-video/devedeng http://www.rastersoft.com/programas/devede.html
 * media-video/mkvtoolnix https://mkvtoolnix.download/
