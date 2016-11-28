@@ -84,7 +84,6 @@ Create new recipes for the latest available releases of:
 * app-crypt/signify https://www.openbsd.org/
 * app-crypt/steghide http://steghide.sourceforge.net/
 * app-crypt/stegsnow http://www.darkside.com.au/snow/
-* app-crypt/outguess-rebirth http://outguess-rebirth.com/
 * app-crypt/stegdetect https://github.com/abeluck/stegdetect
 * app-crypt/libu2f-host https://developers.yubico.com/libu2f-host/
 * app-crypt/libu2f-server https://developers.yubico.com/libu2f-server/
@@ -160,6 +159,5 @@ Create new recipes for the latest available releases of:
 * net-libs/libbitcoinconsensus https://bitcoincore.org/
 * net-libs/libblkmaker https://github.com/bitcoin/libblkmaker
 * net-dialup/lrzsz https://ohse.de/uwe/software/lrzsz.html
-* net-dialup/minicom http://alioth.debian.org/projects/minicom
 * net-dialup/cutecom http://cutecom.sourceforge.net/
 * app-emulation/previous http://previous.alternative-system.com/ (use branch_realtime)
