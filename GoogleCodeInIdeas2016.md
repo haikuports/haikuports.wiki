@@ -43,7 +43,7 @@ Create new recipes for the latest available releases of:
 * app-misc/jigit http://www.einval.com/~steve/software/JTE/
 * app-misc/binwalk https://github.com/devttys0/binwalk
 * app-misc/diffoscope https://diffoscope.org/
-* dev-util/xdelta http://xdelta.org/
+* ~~dev-util/xdelta http://xdelta.org/~~
 * app-emulation/libguestfs http://libguestfs.org/
 * sys-fs/f2fs-tools https://git.kernel.org/cgit/linux/kernel/git/jaegeuk/f2fs-tools.git
 * sys-fs/squashfs-tools http://squashfs.sourceforge.net/
