@@ -1,5 +1,3 @@
-## Patching Walkthrough
-
 Let's say we are creating a recipe for `cpio`. We'll delete the patchset, and walk through the steps to create it again.
 
 Assuming you're at the root of the ports tree you cloned, we'll start with the following:
