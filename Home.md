@@ -26,7 +26,7 @@ ln -s /boot/home/haikuporter/haikuporter /boot/home/config/non-packaged/bin/
 
 Tips:
 ------------------------------------
-Put this into your `~/config/settings/profile` to search for a string in all patches/recipes with "inpatches {searchstring}" or "inrecipe {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`):
+Put this into your `~/config/settings/profile` to search for a string in all patches/recipes with "inpatches {searchstring}" or "inrecipe {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`; the `-j8` is the number of cores used for compiling ):
 ```
 function inpatches() { grep -rni $1 /path/to/your/haikuports/*/*/patches/*; }
 function inrecipe() { grep -rni $1 /path/to/your/haikuports/*/*/*.recipe; }
