@@ -173,7 +173,7 @@ ARCHITECTURES="x86"
 ARCHITECTURES="x86_gcc2"
 ```
 
-   * gcc2h or gcc4 or gcc4h, building with gcc4.
+   * gcc2h or gcc4, or gcc2h, building with the secondary architecture gcc4.
 ```bash
 ARCHITECTURES="x86_gcc2 x86"
 SECONDARY_ARCHITECTURES="x86"
