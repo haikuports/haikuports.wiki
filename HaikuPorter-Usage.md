@@ -10,7 +10,7 @@ In order to see the available options, please invoke `haikuporter --help`.
 Tips & Tricks
 -------------------------------------
 
-Put this into your `/boot/home/settings/profile` to search for a string in all recipes with `inrecipe {searchstring}`, or to find out if a recipe for a software already exists with `findrecipe {searchstring}`. You build a package with a simple `hp {packagename}` (adjust your /path/to/your/haikuports/):
+Put this into your `~/config/settings/profile` to search for a string in all patches/recipes with "inpatch {searchstring}" or "inrecipe {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`; the `-j8` is the number of cores used for compiling. You may have to create the file "profile" if it doesn't exist already.):
 
 ```
 function inrecipe { grep -rni  /path/to/your/haikuports/*/*/*.recipe; }
