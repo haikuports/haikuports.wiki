@@ -162,3 +162,4 @@ Create new recipes for the latest available releases of:
 * app-emulation/previous http://previous.alternative-system.com/ (use branch_realtime)
 * ???/python-qrtools & QtQR https://launchpad.net/qr-tools (two tasks?)
 * ???/ancestris http://en.ancestris.org/index.php?title=Main_Page
+* dev-utils/panopticon https://panopticon.re/
