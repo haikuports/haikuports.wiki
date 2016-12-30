@@ -163,3 +163,4 @@ Create new recipes for the latest available releases of:
 * ???/python-qrtools & QtQR https://launchpad.net/qr-tools (two tasks?)
 * ???/ancestris http://en.ancestris.org/index.php?title=Main_Page
 * dev-utils/panopticon https://panopticon.re/
+* app-text/katarakt https://gitlab.cs.fau.de/Qui_Sum/katarakt
