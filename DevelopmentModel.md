@@ -11,7 +11,7 @@ For this article, we assume the user:
 
 What are feature-branches?
 ----
-The default branch git creates for you is called `master`. Typically all your development happens there. However, this is not the best approach because e.g. if you're developing a new feature, you can't fix bugs in an already released version. That's where feature-branches come in. You create a branch called `new-feature` off of your `master`. Then if you want to fix bugs without pulling in code of the new, not ready feature, you can just switch the branch you're working on.
+The default branch git creates for you is called `master`. Typically all your development happens there. However, this is not the best approach because e.g. if you're developing a new feature, you can't fix bugs in an already released version. That's where feature-branches come in. You create a branch called `new-feature` off of your `master`. Then if you want to fix bugs without pulling in code of the new, not ready feature, you can just switch the branch you are working on.
 
 We can consider new recipes or updates to existing ones *features*.
 
