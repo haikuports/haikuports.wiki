@@ -15,7 +15,7 @@ The default branch git creates for you is called `master`. Typically all your de
 
 We can consider new recipes or updates to existing ones *features*.
 
-The important part is that you never make changes to your `master` branch, you only update it. This way you can work on multiple features at the same time, without waiting for your pull request to get accepted. Even if there are any issues with it, you can fix them without messing with other features you're working on.
+The important part is that you never make changes to your `master` branch, you only update it. This way you can work on multiple features at the same time, without waiting for your pull request to get accepted. Even if there are any issues with it, you can fix them without messing with other features you are working on.
 
 How do I use feature-branches?
 ------
