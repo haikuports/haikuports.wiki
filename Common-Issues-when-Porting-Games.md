@@ -227,6 +227,15 @@ addAppDeskbarSymlink $appsDir/MyGame "My Game"
 
 Last parameter is optional, it sets the name of the symlink.
 
+How do I get the Window Title/ Icon Name of an SDL game to show the Game Name instead of Untitled?
+-----------------------------------------------------------------------------------
+
+This happens when the programmer forgets to set the SDL_WM_SetCaption.  Find the location in the source code where the SDL window is created and then add a call to SDL_WM_SetCation, substituting in the text of "Window Title" and "Icon Title".
+```
+SDL_WM_SetCaption("Window Title", "Icon Title");
+```
+http://sdl.beuc.net/sdl.wiki/SDL_WM_SetCaption
+
 How do I put huge data files into a different .hpkg file from the game?
 -----------------------------------------------------------------------
 
