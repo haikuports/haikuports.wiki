@@ -24,6 +24,22 @@ Available Options
  * **Required:** No
  * **Default:** 'no'
 
+### OUTPUT_DIRECTORY
+ * **Type:** String
+ * **Contents:** Path to a directory where haikuporter keeps two important
+sub-directories ("packages" and "repository") as well as a shadow tree of the
+tree pointed to by TREE_PATH.  
+When haikuports builds a recipe from a given directory, it puts the source
+tarballs in a "download" sub-directory and creates a work sub-directory that it
+uses during the build.  
+By default, both of these sub-directories are created in the directory that
+holds the recipe file, that is, under the TREE_PATH tree... **_unless_**
+OUTPUT_DIRECTORY is defined, in which case it uses the OUTPUT_DIRECTORY tree.  
+It is perfectly OK to leave OUTPUT_DIRECTORY undefined. If, however, you define
+it then you will probably want to set DOWNLOAD_IN_PORT_DIRECTORY to "yes".
+ * **Required:** No
+ * **Default:** TREE_PATH
+
 ### PACKAGER
  * **Type:** String
  * **Contents:** Full e-mail address (with name) of the packager (i.e. the person that is using HaikuPorter to create packages. This address will be shown in packages, such that the packager can be contacted should there be any problems.
