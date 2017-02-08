@@ -24,21 +24,41 @@ Available Options
  * **Required:** No
  * **Default:** 'no'
 
+### DOWNLOAD_IN_PORT_DIRECTORY
+ * **Type:** YesNo
+ * **Contents:** All the recipe files of a given port, that is, which belong to
+the same directory, share a common 'download' sub-directory which is generally
+in the same directory as the recipe files. If, however, you set OUTPUT_DIRECTORY
+to something different from what you use for TREE_PATH then the 'download'
+sub-directories will be either in the TREE_PATH directory tree or in the
+OUTPUT_DIRECTORY directory tree, depending on the setting of
+DOWNLOAD_IN_PORT_DIRECTORY.
+If it is 'yes' then the 'download' sub-direcotries will be in the TREE_PATH
+directory tree (regardless of whether OUTPUT_DIRECTORY is defined or not.)
+Otherwise, the 'download' sub-directories will be in the OUTPUT_DIRECTORY
+directory tree.
+Most users who set OUTPUT_DIRECTORY will probably want to set
+DOWNLOAD_IN_PORT_DIRECTORY to 'yes'.
+Of course, you can set DOWNLOAD_IN_PORT_DIRECTORY even if you did not set
+OUTPUT_DIRECTORY.
+ * **Required:** No
+ * **Default:** 'no'
+
 ### OUTPUT_DIRECTORY
  * **Type:** String
  * **Contents:** Path to a directory where haikuporter keeps two important
-sub-directories ("packages" and "repository") as well as a shadow tree of the
+sub-directories ('packages' and 'repository') as well as a shadow tree of the
 tree pointed to by TREE_PATH.  
 When haikuports builds a recipe from a given directory, it puts the source
-tarballs in a "download" sub-directory and creates a work sub-directory that it
+tarballs in a 'download' sub-directory and creates a work sub-directory that it
 uses during the build.  
 By default, both of these sub-directories are created in the directory that
 holds the recipe file, that is, under the TREE_PATH tree... **_unless_**
 OUTPUT_DIRECTORY is defined, in which case it uses the OUTPUT_DIRECTORY tree.  
 It is perfectly OK to leave OUTPUT_DIRECTORY undefined. If, however, you define
-it then you will probably want to set DOWNLOAD_IN_PORT_DIRECTORY to "yes".
+it then you will probably want to set DOWNLOAD_IN_PORT_DIRECTORY to 'yes'.
  * **Required:** No
- * **Default:** TREE_PATH
+ * **Default:** $TREE_PATH
 
 ### PACKAGER
  * **Type:** String
