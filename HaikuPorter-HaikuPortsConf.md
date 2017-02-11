@@ -80,6 +80,14 @@ builds.
  * **Required:** No
  * **Default:** $OUTPUT_DIRECTORY/repository
 
+### SECONDARY_TARGET_ARCHITECTURES
+ * **Type:** MachineArchitecture
+ * **Contents:** A list of secondary architectures for which haikuporter should
+be allowed to build packages.
+Currently, the only possible values are 'x86' on x86_gcc2 hybrid, or 'x86_gcc2' on x86 hybrid.
+ * **Required:** No
+ * **Default:** None
+
 ### TARGET_ARCHITECTURE
  * **Type:** MachineArchitecture
  * **Contents:** If the ports tree in use is the 'haikuports.cross'-tree, HaikuPorter needs to be told for which target architecture the bootstrap-packages should be built. These machine architectures are currently supported:
