@@ -66,6 +66,20 @@ it then you will probably want to set DOWNLOAD_IN_PORT_DIRECTORY to 'yes'.
  * **Required:** Yes
  * **Default:** None
 
+### PACKAGES_PATH
+ * **Type:** String
+ * **Contents:** Path to the directory where haikuporter puts the packages it
+builds.
+ * **Required:** No
+ * **Default:** $OUTPUT_DIRECTORY/packages
+
+### REPOSITORY_PATH
+ * **Type:** String
+ * **Contents:** Path to the directory where haikuporter keeps all the
+'.DependencyInfo' files.
+ * **Required:** No
+ * **Default:** $OUTPUT_DIRECTORY/repository
+
 ### TARGET_ARCHITECTURE
  * **Type:** MachineArchitecture
  * **Contents:** If the ports tree in use is the 'haikuports.cross'-tree, HaikuPorter needs to be told for which target architecture the bootstrap-packages should be built. These machine architectures are currently supported:
