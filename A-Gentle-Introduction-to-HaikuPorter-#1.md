@@ -104,7 +104,7 @@ PROVIDES="
 	projectX = $portVersion
 	"
 REQUIRES="
-        haiku >= $haikuVersion
+        haiku
         "
 
 BUILD_REQUIRES="
@@ -240,7 +240,7 @@ This translates into a REQUIRES block of:
 
 ```bash
 REQUIRES="
-	haiku >= $haikuVersion
+	haiku
 	ncurses
 	python
 	cmd:python
@@ -260,7 +260,7 @@ This translates into a BUILD_REQUIRES block of:
 
 ```bash
 BUILD_REQUIRES="
-	haiku_devel >= $haikuVersion
+	haiku_devel
 	gettext
 	python
 	cmd:autoconf
