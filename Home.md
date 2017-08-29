@@ -32,6 +32,11 @@ function inpatches() { grep -rni $1 /path/to/your/haikuports/*/*/patches/*; }
 function inrecipe() { grep -rni $1 /path/to/your/haikuports/*/*/*.recipe; }
 alias hp="haikuporter -S -j8 --get-dependencies --no-source-packages"
 ```
+
+You can use this page to check packages which need an update to a newer version:
+
+https://repology.org/metapackages/outdated-in-repo/haikuports_master/q/
+
 Get Involved
 ------------------------------------
 
