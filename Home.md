@@ -28,8 +28,8 @@ Tips:
 ------------------------------------
 Put this into your `~/config/settings/profile` to search for a string in all patches/recipes with "inpatch {searchstring}" or "inrecipe {searchstring}" and build a package with `hp {packagename}` (adjust your `/path/to/your/haikuports/`; the `-j8` is the number of cores used for compiling. You may have to create the file "profile" if it doesn't exist already.):
 ```
-function inpatches() { grep -rni $1 /path/to/your/haikuports/*/*/patches/*; }
-function inrecipe() { grep -rni $1 /path/to/your/haikuports/*/*/*.recipe; }
+function inpatches() { grep -rni $1 /path/to/haikuports/*/*/patches/*; }
+function inrecipe() { find /path/to/haikuports-maxdepth 3 -type f -name *.recipe | xargs grep -rni --col $1 ; }
 alias hp="haikuporter -S -j8 --get-dependencies --no-source-packages"
 ```
 
