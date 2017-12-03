@@ -45,6 +45,8 @@ REQUIRES_devel
 BUILD_REQUIRES
 BUILD_PREREQUIRES
 
+defineDebugInfoPackage
+
 BUILD()
 
 INSTALL()
@@ -120,6 +122,16 @@ Be careful when using `$portName` variable in attributes like `SOURCE_FILENAME`,
 ### Tools package
 
 Some libraries like *tiff* or *glew* distribute additional tools. These programs should be built only for the main architecture (unless the whole package can only be built for a secondary architecture) and distributed in package which name has `_tools` suffix.
+
+### Debuginfo package
+
+All packages should define `debuginfo` package. This way when downloading a library user downloads only necessary data.
+This can be done with `defineDebugInfoPackage` macro. Example:
+```
+defineDebugInfoPackage protobuf$secondaryArchSuffix \
+	$binDir/protobuf \
+	$libDir/libprotobuf.so.7.1.0
+```
 
 ### Versions
 
