@@ -445,7 +445,7 @@ TEST()
 
 ## Examples
 
-### A simple example
+### A simple example (using an outdated style for `DESCRIPTION`)
 
 This is the build recipe for `gawk`, which is rather generic. It provides two commands (one of which is just a symlink to the other) and it just requires Haiku for execution.
 
@@ -507,6 +507,56 @@ INSTALL()
 TEST()
 {
 	make check
+}
+```
+
+### A simple example (using the recommended style for `DESCRIPTION`)
+
+```bash
+SUMMARY="Prints out location of specified executables that are in your PATH"
+DESCRIPTION="GNU 'which' is an utility that is used to find which executable \
+(or alias or shell function) is executed when entered on the shell prompt."
+HOMEPAGE="http://carlo17.home.xs4all.nl/which/"
+COPYRIGHT="Free Software Foundation"
+LICENSE="GNU GPL v2"
+REVISION="4"
+SOURCE_URI="https://ftp.gnu.org/gnu/which/which-$portVersion.tar.gz"
+CHECKSUM_SHA256="f4a245b94124b377d8b49646bf421f9155d36aa7614b6ebf83705d3ffc76eaad"
+PATCHES="which-$portVersion.patch"
+
+ARCHITECTURES="x86_gcc2 x86 x86_64 arm"
+
+PROVIDES="
+	which = $portVersion
+	cmd:which = $portVersion
+	"
+REQUIRES="
+	haiku
+	"
+
+BUILD_REQUIRES="
+	haiku_devel
+	"
+BUILD_PREREQUIRES="
+	cmd:awk
+	cmd:gcc
+	cmd:grep
+	cmd:make
+	cmd:sed
+	"
+
+defineDebugInfoPackage which \
+	$binDir/which
+
+BUILD()
+{
+	runConfigure ./configure --disable-dependency-tracking
+	make $jobArgs
+}
+
+INSTALL()
+{
+	make install
 }
 ```
 
