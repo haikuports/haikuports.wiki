@@ -25,6 +25,7 @@ DESCRIPTION
 HOMEPAGE
 COPYRIGHT
 LICENSE
+srcGitRev
 REVISION
 SOURCE_URI
 CHECKSUM_SHA256
@@ -36,11 +37,18 @@ ADDITIONAL_FILES
 ARCHITECTURES
 SECONDARY_ARCHITECTURES
 
+libVersion
+libVersionCompat
+
 GLOBAL_WRITABLE_FILES
 USER_SETTINGS_FILES
 
 PROVIDES
 REQUIRES
+CONFLICTS
+REPLACES
+SUPPLEMENTS
+FRESHENS
 
 PROVIDES_devel
 REQUIRES_devel
@@ -50,12 +58,19 @@ BUILD_PREREQUIRES
 
 defineDebugInfoPackage
 
+PATCH()
+
 BUILD()
 
 INSTALL()
 
 TEST()
 ```
+Remarks:
+* Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`.
+* The `defineDebugInfoPackage` macro is optional.
+* `PATCH()`, `BUILD()` and `TEST()` are optional.
+* Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `libVersion`, `libVersionCompat`.
 
 ### Summary
 
