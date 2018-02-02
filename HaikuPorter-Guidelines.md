@@ -37,6 +37,9 @@ ADDITIONAL_FILES
 ARCHITECTURES
 SECONDARY_ARCHITECTURES
 
+commandSuffix
+commandBinDir
+
 libVersion
 libVersionCompat
 
@@ -70,7 +73,7 @@ Remarks:
 * Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`.
 * The `defineDebugInfoPackage` macro is optional.
 * `PATCH()`, `BUILD()` and `TEST()` are optional.
-* Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `libVersion`, `libVersionCompat`.
+* Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `commandSuffix`, [`commandBinDir`](#using-the-commandbindir-user-variable), `libVersion`, [`libVersionCompat`](#using-the-libversioncompat-user-variable).
 
 ### Summary
 
@@ -117,11 +120,14 @@ application, without thereby giving up execution speed."
 
 ### Source URI
 
-Although 80-character limit rule does not apply to links, it is preferred for them to follow it.
+Although the 80-character limit rule does not apply to the `SOURCE_URI` and `SOURCE_URI_n` links, it is recommended to use shorter URIs when this is possible.
 For example, sourceforge.net links can get pretty long, so sourceforge offers alternative link format for file downloads:
 ```
-http://prdownloads.sf.net/<project-name>/<file-name>
+https://downloads.sourceforge.net/<project-name>/<file-name>
 ```
+Downloading archives with these URIs is recommended because SourceForge can select the nearest available mirror, automatically find the subdirectory and send the correct redirect.
+
+To check that, on SourceForge, the _long_ URI `https://sourceforge.net/projects/<project-name>/files/<path-to-the-subdirectory>/<file-name>` can be replaced by the _short_ URI, it is recommended to check with e.g. `curl --head --location` (or `curl -IL`) that the _long_ and _short_ URIs lead to the same `Content-Length:` size and `Last-Modified:` timestamp.
 
 ### Source directory
 
@@ -166,6 +172,35 @@ Revisions are used to distinguish different software packages that have the same
 ### Creating directories
 
 When you are creating a directory, always use `mkdir -p`. This way build won't fail if the directory already exists.
+
+### Using the commandBinDir user variable
+
+If a recipe providing `cmd:` runtimes cannot be built on `x86_gcc2` primary architecture then it is recommended to define `commandSuffix` and `commandBinDir` variables with:
+```sh
+commandSuffix=$secondaryArchSuffix
+commandBinDir=$binDir
+if [ "$targetArchitecture" = x86_gcc2 ]; then
+	commandSuffix=
+	commandBinDir=$prefix/bin
+fi
+```
+Then:
+* in `PROVIDES`, for every line starting with `cmd:`, `$secondaryArchSuffix` should be replaced by `$commandSuffix`.
+* in `defineDebugInfoPackage`, every occurrence of `$binDir` should be replaced by `$commandBinDir`.
+* in `BUILD()`, `runConfigure ./configure` should be replaced by `runConfigure --omit-dirs binDir ./configure --bindir $commandBinDir`.
+
+Remark: `commandSuffix` and `commandBinDir` should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
+
+### Using the libVersionCompat user variable
+
+If a recipe provides a shared library, it can be handy to define `libVersion` and `libVersionCompat` like in the following example:
+```sh
+libVersion="5.1.10"
+libVersionCompat="$libVersion compat >= ${libVersion%%.*}"
+```
+This allows to replace:
+* `= 5.1.10 compat >= 5` by `$libVersionCompat` in the recipe's `PROVIDES` and `PROVIDES_devel`;
+* `$libDir/libtiff.so.5.1.10` by `$libDir/libtiff.so.$libVersion` in `defineDebugInfoPackage`.
 
 Hybrid-aware recipes
 ----------------------------------------
