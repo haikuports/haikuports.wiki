@@ -2,6 +2,8 @@ HaikuPorts Development Model
 ================================
 This article is dedicated for users with little knowledge on how to use `git`. If you're an advanced git user, all you need to know is that we prefer getting collaborations as pull requests and the best method to use is to develop in feature-branches. The following part of this article explains this concept.
 
+![Workflow Diagram](https://github.com/haikuports/haikuports/wiki/HaikuPorts-HaikuArchives-WorkflowDiagram.png)
+
 For this article, we assume the user:
 
 * has cloned and installed [haikuporter](https://github.com/haikuports/haikuports/wiki/Home)
