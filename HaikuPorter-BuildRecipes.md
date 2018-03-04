@@ -285,19 +285,19 @@ As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package wor
 * **Default:** None
 
 #### BUILD_PREREQUIRES
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines the set of commands that will be executed on the build host during the build process. Usually, this will be tools like `gcc`, `binutils`, `make`, `sed`, `grep`, etc.
 * **Required:** No
 * **Default:** `""`
 
 #### BUILD_REQUIRES
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines the set of development libraries (or other files with a similar purpose) that are required during the build process. Usually, this will be one `devel`-library specification for every library the built package depends on.
 * **Required:** No
 * **Default:** `""`
 
 #### CONFLICTS
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines a list of things (other packages, commands, libraries, etc.) that this package conflicts with.
 * **Required:** No
 * **Default:** `""`
@@ -315,13 +315,13 @@ As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package wor
 * **Default:** None
 
 #### FRESHENS
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Specifies that this package will freshen (override) one or files of the given package, command, etc.
 * **Required:** No
 * **Default:** `""`
 
 #### GLOBAL_WRITABLE_FILES
-* **Type:** Multiline-String, one `global_writable_file_info`-specification per line (empty lines will be ignored). For details on `global_writable_file_info`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `global_writable_file_info`-specification per line (empty lines will be ignored). For details on `global_writable_file_info`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines one or more global writable files or directories, which are expected to be written to when the program provided by the package executes. This can for instance be a settings file or a directory for cache files.
 * **Required:** No
 * **Default:** `""`
@@ -341,7 +341,7 @@ The licenses should either be picked from the list in /system/data/licenses, or 
 * **Default:** `""`
 
 #### PACKAGE_USERS
-* **Type:** Multiline-String, one `user`-specification per line (empty lines will be ignored). For details on `user`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `user`-specification per line (empty lines will be ignored). For details on `user`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines one or more Unix users that are required by the package. These users will be created upon installation of the package.
 * **Required:** No
 * **Default:** `""`
@@ -353,19 +353,19 @@ The licenses should either be picked from the list in /system/data/licenses, or 
 * **Default:** `""`
 
 #### PROVIDES
-* **Type:** Multiline-String, one `entity`-specification per line (empty lines will be ignored). For details on `entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `entity`-specification per line (empty lines will be ignored). For details on `entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines the set of commands, libraries, development-libraries, virtual entities, etc. that this package provides. Amongst these, every package provides itself (i.e. `PROVIDES` must include an entity matching the package name.
 * **Required:** Yes
 * **Default:** None
 
 #### REPLACES
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines the set of commands, libraries, packages, etc that this package replaces. This is for instance useful when a package has been split, as you can tell the package manager which packages need to be installed instead of the package that got split.
 * **Required:** No
 * **Default:** `""`
 
 #### REQUIRES
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines the set of commands, libraries, packages, virtual entities, etc. that are required at runtime by the packaged software. The package can only be installed when all its requirements are fulfilled.
 * **Required:** No
 * **Default:** `""`
@@ -381,13 +381,13 @@ The licenses should either be picked from the list in /system/data/licenses, or 
 * **Default:** None
 
 #### SUPPLEMENTS
-* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines the set of commands, libraries, packages, etc that this package supplements. This is for instance useful when a library port provides a sibling package containing just the python bindings for that library. This sibling package could specify `SUPPLEMENTS=python` in order to be automatically selected for installation alongside the base package when python is already installed.
 * **Required:** No
 * **Default:** `""`
 
 #### USER_SETTINGS_FILES
-* **Type:** Multiline-String, one `user_settings_file_info`-specification per line (empty lines will be ignored). For details on `user_settings_file_info`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.wiki).
+* **Type:** Multiline-String, one `user_settings_file_info`-specification per line (empty lines will be ignored). For details on `user_settings_file_info`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
 * **Purpose:** Defines one or more user settings files or directories used by the packaged software.
 * **Required:** No
 * **Default:** `""`
