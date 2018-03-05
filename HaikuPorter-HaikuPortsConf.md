@@ -119,7 +119,8 @@ By default, both of these sub-directories are created in the directory that
 holds the recipe file, that is, under the TREE_PATH tree... **_unless_**
 OUTPUT_DIRECTORY is defined, in which case it uses the OUTPUT_DIRECTORY tree.  
 It is perfectly OK to leave OUTPUT_DIRECTORY undefined. If, however, you define
-it then you will probably want to set DOWNLOAD_IN_PORT_DIRECTORY to 'yes'.
+it then you will probably want to set DOWNLOAD_IN_PORT_DIRECTORY to 'yes'.  
+OUTPUT_DIRECTORY should **_not_** contain any white space or tab characters.
  * **Required:** No
  * **Default:** $TREE_PATH
 
@@ -166,5 +167,8 @@ Currently, the only possible values are 'x86' on x86_gcc2 hybrid, or 'x86_gcc2' 
  * **Contents:** The path to the ports tree containing all the build recipe files. This usually is a checkout of one of these two git-repositories:
     * [haikuports](https://github.com/haikuports/haikuports): The main repository of HaikuPorts, packages made available through Haiku's official software repositories are built using this ports tree.
     * [haikuports.cross](https://github.com/haikuports/haikuports.cross): The cross-build repository used for bootstrapping Haiku on a new architecture or when an binary incompatible change has been made to an existing architecture. The packages in this ports tree are being cross-compiled.
+
+TREE_PATH may **_not_** contain any white space or tab characters.
+This restriction does not apply if OUTPUT_DIRECTORY is defined.
  * **Required:** Yes
  * **Default:** None
