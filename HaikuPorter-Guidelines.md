@@ -59,6 +59,8 @@ REQUIRES_devel
 BUILD_REQUIRES
 BUILD_PREREQUIRES
 
+TEST_REQUIRES
+
 defineDebugInfoPackage
 
 PATCH()
@@ -70,7 +72,7 @@ INSTALL()
 TEST()
 ```
 Remarks:
-* Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`.
+* Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`, `TEST_REQUIRES`.
 * The `defineDebugInfoPackage` macro is optional.
 * `PATCH()`, `BUILD()` and `TEST()` are optional.
 * Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `commandSuffix`, [`commandBinDir`](#using-the-commandbindir-user-variable), `libVersion`, [`libVersionCompat`](#using-the-libversioncompat-user-variable).
@@ -153,8 +155,8 @@ All packages should define `debuginfo` package. This way when downloading a libr
 This can be done with `defineDebugInfoPackage` macro. Example:
 ```
 defineDebugInfoPackage protobuf$secondaryArchSuffix \
-	$binDir/protobuf \
-	$libDir/libprotobuf.so.7.1.0
+	"$binDir"/protobuf \
+	"$libDir"/libprotobuf.so.7.1.0
 ```
 
 ### Versions
@@ -187,7 +189,7 @@ fi
 Then:
 * in `PROVIDES`, for every line starting with `cmd:`, `$secondaryArchSuffix` should be replaced by `$commandSuffix`.
 * in `defineDebugInfoPackage`, every occurrence of `$binDir` should be replaced by `$commandBinDir`.
-* in `BUILD()`, `runConfigure ./configure` should be replaced by `runConfigure --omit-dirs binDir ./configure --bindir $commandBinDir`.
+* in `BUILD()`, `runConfigure ./configure` should be replaced by `runConfigure --omit-dirs binDir ./configure --bindir="$commandBinDir"`.
 
 Remark: `commandSuffix` and `commandBinDir` should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
 
