@@ -39,6 +39,7 @@ SECONDARY_ARCHITECTURES
 
 commandSuffix
 commandBinDir
+relativeCommandBinDir
 
 libVersion
 libVersionCompat
@@ -75,7 +76,7 @@ Remarks:
 * Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`, `TEST_REQUIRES`.
 * The `defineDebugInfoPackage` macro is optional.
 * `PATCH()`, `BUILD()` and `TEST()` are optional.
-* Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `commandSuffix`, [`commandBinDir`](#using-the-commandbindir-user-variable), `libVersion`, [`libVersionCompat`](#using-the-libversioncompat-user-variable).
+* Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `commandSuffix`, [`commandBinDir`](#using-the-commandbindir-user-variable), `relativeCommandBinDir` `libVersion`, [`libVersionCompat`](#using-the-libversioncompat-user-variable).
 
 ### Summary
 
@@ -177,21 +178,26 @@ When you are creating a directory, always use `mkdir -p`. This way build won't f
 
 ### Using the commandBinDir user variable
 
-If a recipe providing `cmd:` runtimes cannot be built on `x86_gcc2` primary architecture then it is recommended to define `commandSuffix` and `commandBinDir` variables with:
-```sh
+If a recipe providing `cmd:` runtimes cannot be built on `x86_gcc2` primary architecture then it is recommended to define `commandSuffix`, `commandBinDir` and `relativeCommandBinDir` (if needed) with:
+```bash
 commandSuffix=$secondaryArchSuffix
 commandBinDir=$binDir
+relativeCommandBinDir=$relativeBinDir
 if [ "$targetArchitecture" = x86_gcc2 ]; then
 	commandSuffix=
 	commandBinDir=$prefix/bin
+	relativeCommandBinDir=bin
 fi
 ```
 Then:
 * in `PROVIDES`, for every line starting with `cmd:`, `$secondaryArchSuffix` should be replaced by `$commandSuffix`.
 * in `defineDebugInfoPackage`, every occurrence of `$binDir` should be replaced by `$commandBinDir`.
-* in `BUILD()`, `runConfigure ./configure` should be replaced by `runConfigure --omit-dirs binDir ./configure --bindir="$commandBinDir"`.
+* in `BUILD()`, `runConfigure ./configure` should be replaced by `runConfigure --omit-dirs binDir ./configure --bindir="$commandBinDir"`, and `$relativeBinDir` should be replaced by `$relativeCommandBinDir` where appropriate.
 
-Remark: `commandSuffix` and `commandBinDir` should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
+Remarks:
+* `commandSuffix` and `commandBinDir` and/or should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
+* `commandSuffix` may also be required in `cmd:` entries of `REQUIRES`, `BUILD_PREREQUIRES` or `TEST_REQUIRES` to pull runtimes from recipes which do not build on a primary architecture.
+* `commandBinDir` and/or `relativeCommandBinDir` can be omitted if they are not needed.
 
 ### Using the libVersionCompat user variable
 
