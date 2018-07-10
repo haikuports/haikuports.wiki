@@ -25,3 +25,9 @@ Future directions
 -----------------
 - Enable contributors to easily use our infra to build packages (without pushing stuff to this repo, ofc)
 - Generate an AI that can do all the work for us :D
+
+Stuff of interests
+------------------
+- `haikuporter revbump script`_
+
+.. _`haikuporter revbump script`: https://github.com/haikuports/haikuporter/blob/master/tools/bump-revisions-of-dependents.sh
