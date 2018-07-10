@@ -1,0 +1,27 @@
+This procedure applies to library which are depended upon by other recipe in HaikuPorts. The purpose of this procedure is to make sure packages aren't broken when users install them.
+
+This document is a Work In Progress, meaning that it may change considerably at any given point in time.
+
+Todo
+----
+- Research other projects timeline for dropping old libraries
+- Script for listing dependent packages
+
+Procedure
+---------
+#. Update the library, make sure it works just as well as the old version
+#. If the library soname changes, continue, if not, dump the old version
+#. Rename the old library recipe to ``<name><soname>-<version>``, remember to reset `REVISION`
+#. Open an issue with the list of dependent packages (with checkboxes)
+#. Bump `REVISION` and test every packages listed, making a PR for each
+#. Once all packages are migrated, the old version is marked as deprecated
+
+Deprecated Packages
+...................
+- Drop if security issues are found, or has reached EoL (meaning, not packaged by anyone, or declared so by upstream)
+- Drop if it's believed that packages outside of HaikuPorts doesn't use the library
+
+Future directions
+-----------------
+- Enable contributors to easily use our infra to build packages (without pushing stuff to this repo, ofc)
+- Generate an AI that can do all the work for us :D
