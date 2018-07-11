@@ -2,6 +2,10 @@ This procedure applies to library which are depended upon by other recipe in Hai
 
 This document is a Work In Progress, meaning that it may change considerably at any given point in time.
 
+Contributors, feel free to add your ideas or make any changes. For discussions, see `#2788`_
+
+.. _#2788: https://github.com/haikuports/haikuports/issues/2788
+
 Todo
 ----
 - Research other projects timeline for dropping old libraries
