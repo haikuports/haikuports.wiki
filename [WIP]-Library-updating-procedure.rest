@@ -1,6 +1,6 @@
-This procedure applies to library which are depended upon by other recipe in HaikuPorts. The purpose of this procedure is to make sure packages aren't broken when users install them.
+This procedure applies to library which are depended upon by other recipe in HaikuPorts. The purpose of this procedure is to make sure packages aren't broken when users install them, and that old packages continues to work.
 
-This document is a Work In Progress, meaning that it may change considerably at any given point in time.
+This document is a Work In Progress, meaning that it may change considerably at any given point in time and should be followed with skepticism.
 
 Contributors, feel free to add your ideas or make any changes. For discussions, see `#2788`_
 
@@ -10,25 +10,28 @@ Todo
 ----
 - Research other projects timeline for dropping old libraries
 - Script for listing dependent packages
+- Figure out a good way to split HaikuPorts development so that stability of packages can be guaranteed
 
 Procedure
 ---------
 #. Update the library, make sure it works just as well as the old version
 #. If the library soname changes, continue, if not, dump the old version
-#. Rename the old library recipe to ``<name><soname>-<version>``, remember to reset `REVISION`
+#. Rename the old library recipe to ``<name><soname>-<version>``, remember to reset ``REVISION``
 #. Open an issue with the list of dependent packages (with checkboxes)
-#. Bump `REVISION` and test every packages listed, making a PR for each
+#. Bump ``REVISION`` and test every packages listed, making a PR for each
 #. Once all packages are migrated, the old version is marked as deprecated
 
 Deprecated Packages
 ...................
-- Drop if security issues are found, or has reached EoL (meaning, not packaged by anyone, or declared so by upstream)
-- Drop if it's believed that packages outside of HaikuPorts doesn't use the library
+Deprecated Packages are packages supported by HaikuPorts, but not recommended to be used for development.
+
+- Drop if security issues are found and it's not possible to walkaround/backport the fixes
+- Drop if it's believed that no one use that package
 
 Future directions
 -----------------
-- Enable contributors to easily use our infra to build packages (without pushing stuff to this repo, ofc)
-- Generate an AI that can do all the work for us :D
+- Enable contributors to easily use our infra to build packages
+- Patch ``libsolv`` to allow co-installation of different versions of a provider if there aren't any conflicts, effectively eliminating the rename of old packages
 
 Stuff of interests
 ------------------
