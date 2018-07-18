@@ -138,6 +138,13 @@ Most sources when unpacked are in directory named \<port name\>-\<port version\>
 
 **NOTE:** Sometimes using `cd` in your recipes is necessary. It is unallowed only when used to navigate to package's main directory.
 
+
+### Patches
+
+Patches should only be leveraged long-term when a project is unwilling or unable
+to accept code contributions for Haiku. Try and upstream
+changes at all costs. 
+
 ### Archive name
 
 Our policy specifies that all archives' names should be in \<port name\>-\<port version\> format. Again, most packages are named like that. For those that are not, use `SOURCE_FILENAME` attribute.
