@@ -214,7 +214,7 @@ Remarks:
 
 If a recipe provides a shared library, it can be handy to define `libVersion` and `libVersionCompat` like in the following example:
 ```sh
-libVersion="5.1.10"
+libVersion=5.1.10
 libVersionCompat="$libVersion compat >= ${libVersion%%.*}"
 ```
 This allows to replace:
