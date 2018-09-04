@@ -206,7 +206,7 @@ Then:
 * in `BUILD()`, `runConfigure ./configure` should be replaced by `runConfigure --omit-dirs binDir ./configure --bindir="$commandBinDir"`, and `$relativeBinDir` should be replaced by `$relativeCommandBinDir` where appropriate.
 
 Remarks:
-* `commandSuffix` and `commandBinDir` and/or should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
+* `commandSuffix` and/or `commandBinDir` should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
 * `commandSuffix` may also be required in `cmd:` entries of `REQUIRES`, `BUILD_PREREQUIRES` or `TEST_REQUIRES` to pull runtimes from recipes which do not build on a primary architecture.
 * `commandBinDir` and/or `relativeCommandBinDir` can be omitted if they are not needed.
 
