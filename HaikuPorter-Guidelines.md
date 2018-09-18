@@ -214,12 +214,12 @@ Remarks:
 
 If a recipe provides a shared library, it can be handy to define `libVersion` and `libVersionCompat` like in the following example:
 ```sh
-libVersion=5.1.10
+libVersion="5.1.10"
 libVersionCompat="$libVersion compat >= ${libVersion%%.*}"
 ```
 This allows to replace:
 * `= 5.1.10 compat >= 5` by `$libVersionCompat` in the recipe's `PROVIDES` and `PROVIDES_devel`;
-* `$libDir/libtiff.so.5.1.10` by `$libDir/libtiff.so.$libVersion` in `defineDebugInfoPackage`.
+* `"$libDir"/libtiff.so.5.1.10` by `"$libDir"/libtiff.so.$libVersion` in `defineDebugInfoPackage`.
 
 Hybrid-aware recipes
 ----------------------------------------
