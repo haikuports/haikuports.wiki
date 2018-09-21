@@ -613,3 +613,5 @@ To uninstall the package, you can remove it from the ~/config/packages/ director
 **Article conclusion.**
 
 If you've got this far, congratulations! You've now created a .recipe file, mostly from scratch. You've taken a generic GNU which project source code, applied Haiku-specific patches via your recipe, and generated a package. You've deployed the package, and uninstalled the package.
+
+What if you need to patch the program to build? [[Patching with HaikuPorter]] explains all you need to know about creating patchsets.
