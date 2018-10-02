@@ -136,6 +136,12 @@ Downloading archives with these URIs is recommended because SourceForge can sele
 
 To check that, on SourceForge, the _long_ URI `https://sourceforge.net/projects/<project-name>/files/<path-to-the-subdirectory>/<file-name>` can be replaced by the _short_ URI, it is recommended to check with e.g. `curl --head --location` (or `curl -IL`) that the _long_ and _short_ URIs lead to the same `Content-Length:` size and `Last-Modified:` timestamp.
 
+
+### Archive name
+
+Our policy specifies that all archives' names should be in \<port name\>-\<port version\> format. Again, most packages are named like that. For those that are not, use `SOURCE_FILENAME` attribute.
+
+
 ### Source directory
 
 Most sources when unpacked are in directory named \<port name\>-\<port version\>. This is default setting for HaikuPorter and if that is the case with package you are porting, you do not need to specify source directory explicitly. However, in other cases you should use `SOURCE_DIR` attribute and specify directory there, instead of using `cd`.
@@ -148,10 +154,6 @@ Most sources when unpacked are in directory named \<port name\>-\<port version\>
 Patches should only be leveraged long-term when a project is unwilling or unable
 to accept code contributions for Haiku. Try and upstream
 changes at all costs. 
-
-### Archive name
-
-Our policy specifies that all archives' names should be in \<port name\>-\<port version\> format. Again, most packages are named like that. For those that are not, use `SOURCE_FILENAME` attribute.
 
 ### $portName variable
 
