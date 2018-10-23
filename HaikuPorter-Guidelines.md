@@ -191,7 +191,7 @@ When you are creating a directory, always use `mkdir -p`. This way build won't f
 
 ### Using the commandBinDir user variable
 
-If a recipe providing `cmd:` runtimes cannot be built on `x86_gcc2` primary architecture then it is recommended to define `commandSuffix`, `commandBinDir` and `relativeCommandBinDir` (if needed) with:
+If a recipe providing `cmd:` runtimes cannot be built on `x86_gcc2` primary architecture then it is recommended to define `commandSuffix` (in some cases), `commandBinDir` and `relativeCommandBinDir` (if needed) with:
 ```bash
 commandSuffix=$secondaryArchSuffix
 commandBinDir=$binDir
@@ -211,6 +211,14 @@ Remarks:
 * `commandSuffix` and/or `commandBinDir` should only be used for recipes which are marked as broken on a primary architecture (e.g. `x86_gcc2`) but may be built on a secondary architecture (e.g. `x86`.)
 * `commandSuffix` may also be required in `cmd:` entries of `REQUIRES`, `BUILD_PREREQUIRES` or `TEST_REQUIRES` to pull runtimes from recipes which do not build on a primary architecture.
 * `commandBinDir` and/or `relativeCommandBinDir` can be omitted if they are not needed.
+* If the recipe does not provide any library then `commandSuffix` should not be added. Instead, the `SECONDARY_ARCHITECTURES="x86"` line should be enclosed inside a test:
+```bash
+ARCHITECTURES="!x86_gcc2 ... "
+if [ "$targetArchitecture" = x86_gcc2 ]; then
+SECONDARY_ARCHITECTURES="x86"
+fi
+```
+(Of course, the `...` in `ARCHITECTURES` is the list of primary architectures where the recipe builds fine.)
 
 ### Using the libVersionCompat user variable
 
