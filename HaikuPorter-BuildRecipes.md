@@ -283,6 +283,7 @@ This is the set of per-package variables:
 As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package works on `x86_gcc2`, has not been tested (but is expected to work) on `x86` but is known to be broken on `ppc`.
 * **Required:** Yes
 * **Default:** None
+* **Remarks:** `ARCHITECTURES` may be `"any"` or `"source`" or any combination of one or more of the other possible choices. For historical reasons the preferred order is: `ARCHITECTURES="x86_gcc2 x86 x86_64 arm ppc"` but in most cases `arm` and `ppc` are not even mentioned.
 
 #### BUILD_PREREQUIRES
 * **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
