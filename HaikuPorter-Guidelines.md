@@ -125,6 +125,31 @@ Library, you can easily adapt any VIGRA component to the needs of your \
 application, without thereby giving up execution speed."
 ```
 
+### HOMEPAGE
+
+`HOMEPAGE` should be a valid URL. Many browsers have default configurations that hide the trailing slash of URLs such as `http://example.org/`, so they display e.g. `http://example.org`, but this does not mean that all URLs displayed are valid. Examples of valid URLs are shown in the first column of this table:
+
+Right | Wrong
+--- | ---
+`http://example.org/` | `http://example.org`
+`https://www.libreoffice.org/` | `https://www.libreoffice.org`
+`https://github.com/humdingerb/quicktour` | `https://github.com/humdingerb/quicktour/`
+`https://github.com/HaikuArchives/DocumentViewer` | `https://github.com/HaikuArchives/DocumentViewer/`
+`https://sourceforge.net/projects/launchpad/` | `https://sourceforge.net/projects/launchpad`
+`https://www.gnu.org/software/hello/` | `https://www.gnu.org/software/hello`
+
+Adding a trailing slash is right for some sites but wrong for others. The rules are:
+* Any URL which has an empty path (that is, just a "/" like in `https://www.libreoffice.org/`) should end with a slash.
+* In all other cases the URL should **not** end with a slash, **unless** you get redirected to an URL with a slash. Therefore, if `curl --head http://example.org/path` shows
+  * a `HTTP/1.1 200 OK` then you should use `HOMEPAGE="http://example.org/path"`.
+  * a `Location: http://example.org/path/` after a redirect status such as `HTTP/1.1 301 Moved Permanently` (or any other 3xx HTTP code) then you should use `HOMEPAGE="http://example.org/path/"`.
+
+If a recipe needs more than one URL for its `HOMEPAGE` then this may done using this style, where a tab is inserted in the beginning of each line except the very first:
+```bash
+HOMEPAGE="http://miniupnp.free.fr/
+	https://miniupnp.tuxfamily.org/"
+```
+
 ### Source URI
 
 Although the 80-character limit rule does not apply to the `SOURCE_URI` and `SOURCE_URI_n` links, it is recommended to use shorter URIs when this is possible.
