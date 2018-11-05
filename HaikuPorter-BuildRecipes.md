@@ -271,7 +271,7 @@ The following set of environment variables exists for each defined source archiv
  * hg://, hg+...://: Download via cloning of Mercurial repository.
  * svn://, svn+...://: Download via checkout of Subversion repository.
 
-Finally, there is a set of output variables that can be set per-package. A sibling package can be defined by extending one of these variables with `_<packageSuffix>`. If for instance you set `SUMMAY_devel='Development files for foo'` in the `foo`-recipe, a sibling package `foo_devel` will be created alongside of the base package named `foo`.
+Finally, there is a set of output variables that can be set per-package. A sibling package can be defined by extending one of these variables with `_<packageSuffix>`. If for instance you set `SUMMARY_devel='Development files for foo'` in the `foo`-recipe, a sibling package `foo_devel` will be created alongside of the base package named `foo`.
 
 Each sibling package inherits all the variables from the base package, but can override them individually by providing a value in `<variable>_<packageSuffix>`.
 
@@ -283,7 +283,7 @@ This is the set of per-package variables:
 As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package works on `x86_gcc2`, has not been tested (but is expected to work) on `x86` but is known to be broken on `ppc`.
 * **Required:** Yes
 * **Default:** None
-* **Remarks:** `ARCHITECTURES` may be `"any"` or `"source`" or any combination of one or more of the other possible choices. For historical reasons the preferred order is: `ARCHITECTURES="x86_gcc2 x86 x86_64 arm ppc"` but in most cases `arm` and `ppc` are not even mentioned.
+* **Remarks:** `ARCHITECTURES` may be `"any"` or `"source`" or any combination of one or more of the other possible choices. For historical reasons **the preferred order** is: `ARCHITECTURES="x86_gcc2 x86 x86_64 arm ppc"` but in most cases `arm` and `ppc` are not even mentioned.
 
 #### BUILD_PREREQUIRES
 * **Type:** Multiline-String, one `required_entity`-specification per line (empty lines will be ignored). For details on `required_entity`, please consult [Building Packages](https://git.haiku-os.org/haiku/plain/docs/develop/packages/BuildingPackages.rst).
