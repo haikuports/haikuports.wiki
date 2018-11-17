@@ -103,7 +103,7 @@ SUMMARY="An open source integrated development environment (IDE)"
 Description should explain what the library or application does in more detail, e.g. it can list features.
 It should be at least 2-3 sentences long.
 
-Lines in descriptions should be ended with `\` character so that text displayed in package manager does not have line breaks in wrong places. Description text should not be indented, as it also breaks text layout.
+Lines of the description should not exceed 80 characters in length and have to end with a `\` character so that text displayed in the package manager does not have line breaks in the wrong places. The description text should not be indented, as that also breaks text layout.
 
 **Wrong:**
 ```bash
