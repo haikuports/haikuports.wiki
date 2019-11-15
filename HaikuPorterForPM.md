@@ -35,7 +35,7 @@ All the packages built by HaikuPorter are being collected in the `packages`-fold
 
 ### The Repository
 
-For each port, the most current version that has been marked as stable for the Haiku platform HaikuPorter is running on will be considered the active one. For all active ports, a [.PackageInfo](http://dev.haiku-os.org/wiki/PackageManagement/BuildingPackages#The.PackageInfo) file representing that to-be-built package will be put into the `repository`-folder of the ports tree. Only this set of active package-infos will be considered during dependency resolution among ports.
+For each port, the most current version that has been marked as stable for the Haiku platform HaikuPorter is running on will be considered the active one. For all active ports, a [.PackageInfo](https://git.haiku-os.org/haiku/tree/docs/develop/packages/BuildingPackages.rst#n38) file representing that to-be-built package will be put into the `repository`-folder of the ports tree. Only this set of active package-infos will be considered during dependency resolution among ports.
 
 More info on the repository is available on this subpage: [The Repository](HaikuPorter-Repository).
 
