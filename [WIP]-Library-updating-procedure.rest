@@ -9,7 +9,7 @@ Contributors, feel free to add your ideas or make any changes. For discussions, 
 Todo
 ----
 - Research other projects timeline for dropping old libraries
-- Script for listing dependent packages
+- Script for listing dependent packages ( ``pkgman search -r lib:libpng16`` )
 - Figure out a good way to split HaikuPorts development so that stability of packages can be guaranteed
 
 Procedure
