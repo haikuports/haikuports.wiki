@@ -63,7 +63,7 @@ Apart from Python, HaikuPorter itself requires the following programs/packages:
 
 ### Requirements defined by a recipe file
 
-In order to be able to automatically resolve dependencies and build ports in the correct order, HaikuPorter relies on the build recipe files to actually declare those dependencies. Haiku's [packaging policy](http://dev.haiku-os.org/wiki/PackageManagement/PackagingPolicy) strongly advises packagers to declare dependencies on specific commands and libraries, not on other packages.
+In order to be able to automatically resolve dependencies and build ports in the correct order, HaikuPorter relies on the build recipe files to actually declare those dependencies. Haiku's [packaging policy](https://git.haiku-os.org/haiku/tree/docs/develop/packages/PackagingPolicy.rst) strongly advises packagers to declare dependencies on specific commands and libraries, not on other packages.
 
 More info on how to handle requirements is available on this subpage: [Handling Requirements](HaikuPorter-HandlingRequirements).
 
