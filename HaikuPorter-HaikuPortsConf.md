@@ -3,14 +3,13 @@ Global HaikuPorter Configuration
 
 Global HaikuPorter options are specified in the file `/boot/home/config/settings/haikuports.conf`. This file is expected to be a shell script which can be sourced (executed) by HaikuPorter. The resulting set of environment variables is scanned for the global options known by HaikuPorter.
 
-Here are 3 examples for your haikuports.conf, one for each architecture.
+Here are two examples for your haikuports.conf, one for each architecture.    
 Reminder: In these examples the suggested paths for PACKAGES_PATH and
 REPOSITORY_PATH are inside TREE_PATH but this is not required, and you could put
-them anywhere else.
+them anywhere else.    
 PACKAGES_PATH and OUTPUT_DIRECTORY (or TREE_PATH, if the latter is not defined)
-should, however, be in the same partition.
-Of course, you can use completely different paths.
-The ones given below are just suggestions.
+should, however, be in the same partition.    
+Of course, you can use completely different paths. The ones given below are just suggestions.
 
 * On x86_gcc2:
 ```bash
@@ -33,29 +32,6 @@ TREE_PATH="/mydisk/haikuports"
 # Uncomment the following line if you are using a hybrid x86_gcc2 and wish
 # to build packages for the x86 secondary arch.
 # SECONDARY_ARCHITECTURES="x86"
-```
-
-* On x86:
-```bash
-# HaikuPorts configuration
-
-PACKAGER="Peter Packman <packman@example.org>"
-
-TREE_PATH="/mydisk/haikuports"
-
-# Uncomment the 2 following lines if you multiboot other architectures
-# and use the same TREE_PATH.
-# PACKAGES_PATH="/mydisk/haikuports/packages-x86"
-# REPOSITORY_PATH="/mydisk/haikuports/repository-x86"
-
-# If you wish to be able to switch from one arch to another without having
-# to call "haikuporter -c ..." then you can uncomment the 2 following lines:
-# OUTPUT_DIRECTORY="/mydisk/builds-x86"
-# DOWNLOAD_IN_PORT_DIRECTORY="yes"
-
-# Uncomment the following line if you are using a hybrid x86 and wish
-# to build packages for the x86_gcc2 secondary arch.
-# SECONDARY_ARCHITECTURES="x86_gcc2"
 ```
 
 * On x86_64
