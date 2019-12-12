@@ -17,6 +17,7 @@ cd haikuporter
 cp haikuports-sample.conf /boot/home/config/settings/haikuports.conf # Copy the config file
 lpe ~/config/settings/haikuports.conf # and edit it
 ```
+
 In the haikuports.conf file you need to set the PACKAGER variable to your name/email and the TREE_PATH to where you've cloned the haikuports repo. More information on the variables in the haikuports.conf file can be found [here](HaikuPorter-HaikuPortsConf).
 
 If you ran the above steps in `/boot/home/` (aka. `~`), you can then symlink `haikuporter` so that you can run it from anywhere:
