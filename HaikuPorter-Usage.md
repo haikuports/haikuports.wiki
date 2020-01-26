@@ -19,5 +19,5 @@ export -f inrecipe
 function findrecipe { find /path/to/your/haikuports/* -maxdepth 2 -name *.recipe; }
 export -f findrecipe
 
-alias hp="haikuporter -S -j8 --get-dependencies --no-source-packages"
+alias hp="haikuporter -S -j8 --no-source-packages"
 ```
