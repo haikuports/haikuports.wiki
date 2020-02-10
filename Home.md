@@ -34,7 +34,7 @@ function inrecipe { find /path/to/haikuports -maxdepth 3 -name "*.recipe" \
 | xargs grep -ni --col $1; }
 
 
-alias hp="haikuporter -S -j8 --no-source-packages"
+alias hp="haikuporter -S -j8 --no-source-packages --get-dependencies"
 ```
 
 You can use this page to check packages which need an update to a newer version:
