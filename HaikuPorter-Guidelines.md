@@ -81,6 +81,7 @@ Remarks:
 * The `defineDebugInfoPackage` macro is optional.
 * `PATCH()`, `BUILD()` and `TEST()` are optional.
 * Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `commandSuffix`, [`commandBinDir`](#using-the-commandbindir-user-variable), `relativeCommandBinDir` `libVersion`, [`libVersionCompat`](#using-the-libversioncompat-user-variable).
+* `PROVIDES`, `REQUIRES`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`, `BUILD_REQUIRES`, `BUILD_PREREQUIRES` should be sorted alphabetically (keeping haiku or haiku_devel as first)
 
 ### Summary
 
