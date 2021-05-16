@@ -86,11 +86,12 @@ Remarks:
 ### Summary
 
 The summary should be a single line, not exceeding 70 characters in length. It should not end with a full stop.
-It shouldn't refer to the package's name, because that's clear when selecting a package in HaikuDepot.
+It shouldn't refer to the package's name, because that's clear when selecting a package in HaikuDepot.    
+The framework or language used to develop the software has no place in the Summary, mentioning it runs on Haiku isn't either.
 
 **Wrong:**
 ```bash
-SUMMARY="Paladin is an open source integrated development environment (IDE)."
+SUMMARY="Paladin is an open source integrated development environment (IDE) for Haiku, written in C++ and Qt."
 ```
 
 **Right:**
@@ -98,11 +99,9 @@ SUMMARY="Paladin is an open source integrated development environment (IDE)."
 SUMMARY="An open source integrated development environment (IDE)"
 ```
 
-
 ### Description
 
-Description should explain what the library or application does in more detail, e.g. it can list features.
-It should be at least 2-3 sentences long.
+The description should explain what the library or application does in more detail. It should be at least 2-3 sentences long.
 
 Lines of the description should not exceed 80 characters in length and have to end with a `\` character so that text displayed in the package manager does not have line breaks in the wrong places. The description text should not be indented, as that also breaks text layout.
 
@@ -125,6 +124,13 @@ By using template techniques similar to those in the C++ Standard Template \
 Library, you can easily adapt any VIGRA component to the needs of your \
 application, without thereby giving up execution speed."
 ```
+
+It's OK to go to the software’s homepage and copy & paste some text. Be mindful of a few things though:
+
+* List just a handful of the main features. Nobody appreciates a wall of text.
+* Make sure the description is relevant. Remove features not available for Haiku. Don't recount the history of the development or license changes etc. If it's a game, describe the game play etc. but don't dwell on who bought what and published it when and how.
+* Also, if a game needs data that has to be downloaded/purchase somewhere or is only available on the DVD the game originally came with, do mention that.
+* **Most importantly**: HaikuDepot's full-text search can only find the words used in the summary/description. Take a minute and imagine what search terms users might use when they're interested in that kind of software and artfully insert them into the description.
 
 ### HOMEPAGE
 
