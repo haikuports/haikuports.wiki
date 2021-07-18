@@ -31,7 +31,7 @@ TREE_PATH="/mydisk/haikuports"
 
 # Uncomment the following line if you are using a hybrid x86_gcc2 and wish
 # to build packages for the x86 secondary arch.
-# SECONDARY_ARCHITECTURES="x86"
+# SECONDARY_TARGET_ARCHITECTURES="x86"
 ```
 
 * On x86_64
