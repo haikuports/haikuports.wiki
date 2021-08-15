@@ -199,7 +199,7 @@ These are the global (i.e. one instance per port) environment variables recogniz
 
 #### DISABLE_SOURCE_PACKAGE
 * **Type:** YesNo - one of ['yes', 'true', 'no', 'false'], case insensitive
-* **Purpose:** Normally, HaikuPorter creates a source package for every port. This option can be used to disable the creation of that source package.
+* **Purpose:** Normally, HaikuPorter creates a source package for every port. This option can be used to disable the creation of that source package. This is used mainly for packages where the source and resulting package would be mostly identical. The main two cases are packages which are just encapsulating existing binaries, and packages that contains only scripts that don't need to be compiled.
 * **Required:** No
 * **Default:** 'no'
 
