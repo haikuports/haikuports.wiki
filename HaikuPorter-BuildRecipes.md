@@ -278,8 +278,8 @@ Each sibling package inherits all the variables from the base package, but can o
 This is the set of per-package variables:
 
 #### ARCHITECTURES
-* **Type:** One or more of ['arm', 'ppc', 'x86', 'x86_gcc2', 'x86_64', 'any', 'source'], separated by space.
-* **Purpose:** Specifies the state of this port on the given architectures. Packages that can be installed on any architecture (e.g. a Perl script) would be marked with "any", source packages with "source". For packages with architecture-specific content, each of the machine architectures given in the list can be prepended by either '`?`' or '`!`', which marks the package as being untested or broken on that architecture respectively.
+* **Type:** One or more of ['all', 'arm', 'ppc', 'x86', 'x86_gcc2', 'x86_64', 'any', 'source'], separated by space.
+* **Purpose:** Specifies the state of this port on the given architectures. Packages that have no architecture-specific binaries (e.g. a Perl script) would be marked with "any", source packages with "source". For packages with architecture-specific content, each of the machine architectures given in the list can be prepended by either '`?`' or '`!`', which marks the package as being untested or broken on that architecture respectively. "all" may also be specified similarly, to declare a status for all machine architectures at once. (This can be overridden by adding items after it, e.g. `"all !x86_gcc2"` indicates the recipe can or should be built for all architectures except `x86_gcc2`.)
 As an example:  `ARCHITECTURES="x86_gcc2 ?x86 !ppc"` means that this package works on `x86_gcc2`, has not been tested (but is expected to work) on `x86` but is known to be broken on `ppc`.
 * **Required:** Yes
 * **Default:** None
