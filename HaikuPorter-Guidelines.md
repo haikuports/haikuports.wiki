@@ -103,7 +103,7 @@ SUMMARY="An open source integrated development environment (IDE)"
 
 The description should explain what the library or application does in more detail. It should be at least 2-3 sentences long.
 
-Lines of the description should not exceed 80 characters in length and have to end with a `\` character so that text displayed in the package manager does not have line breaks in the wrong places. The description text should not be indented, as that also breaks text layout.
+Lines of the description should not exceed 100 characters in length and have to end with a `\` character so that text displayed in the package manager does not have line breaks in the wrong places. The description text should not be indented, as that also breaks text layout.
 
 **Wrong:**
 ```bash
@@ -159,7 +159,7 @@ HOMEPAGE="http://miniupnp.free.fr/
 
 ### Source URI
 
-Although the 80-character limit rule does not apply to the `SOURCE_URI` and `SOURCE_URI_n` links, it is recommended to use shorter URIs when this is possible.
+Although the 100-character limit rule does not apply to the `SOURCE_URI` and `SOURCE_URI_n` links, it is recommended to use shorter URIs when this is possible.
 For example, sourceforge.net links can get pretty long, so sourceforge offers alternative link format for file downloads:
 ```
 https://downloads.sourceforge.net/<project-name>/<file-name>
