@@ -60,30 +60,30 @@ diff -urN tuxpaint-0.9.21/src/fonts.c tuxpaint-0.9.21-haiku/src/fonts.c
 Python
 --------------------------------------
 ```python
-#!python
-#!/bin/env python
+#!python3
+#!/bin/env python3
 
-import commands
+import subprocess
 
 # Creating a utility function
 def FindDirectory(aDir):
-	result = commands.getoutput('finddir %s' % aDir)
+	result = subprocess.check_output(['finddir', aDir]).rstrip().decode('utf-8')
 	return result
 
 
 if __name__ == "__main__":
 	# Using the utility function ...
 	B_APPS_DIRECTORY = FindDirectory('B_APPS_DIRECTORY')
-	print 'Using utility function:'
-	print B_APPS_DIRECTORY
+	print('Using utility function:')
+	print(B_APPS_DIRECTORY)
 
 	# Set a baloney value, to display functionality
 	B_APPS_DIRECTORY='Some Text to display the value being set properly'
-	print 'After setting a baloney value:'
-	print B_APPS_DIRECTORY
+	print('After setting a baloney value:')
+	print(B_APPS_DIRECTORY)
 
 	# As a one liner ...
-	B_APPS_DIRECTORY = commands.getoutput('finddir B_APPS_DIRECTORY')
-	print 'Using a one liner:'
-	print B_APPS_DIRECTORY
+	B_APPS_DIRECTORY = subprocess.check_output(['finddir', 'B_APPS_DIRECTORY']).rstrip().decode('utf-8')
+	print('Using a one liner:')
+	print(B_APPS_DIRECTORY)
 ```
