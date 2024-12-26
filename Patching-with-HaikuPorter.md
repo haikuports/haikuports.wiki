@@ -13,7 +13,7 @@ Now, in our recipe, in BUILD_REQUIRES, it needs devel:libiconv, which likely won
 
 Now we can try to build `cpio` and see what happens:
 
-    > haikuporter --no-dependencies cpio
+    > haikuporter cpio
     # eventually, we'll run into an issue!
     /sources/cpio-2.12/src/makepath.c: In function `make_path':
     /sources/cpio-2.12/src/makepath.c:72: parse error before `char'
@@ -34,7 +34,7 @@ So to fix this, we need to go edit the makepath.c file:
 This opens a Tracker window, which you can then right-click on `src`, and click on `makepath.c` to open it in Pe. Then
 locate the error, and fix as required, save the file and close it once done. Let's see if that fixed our problem:
 
-    > haikuporter --no-dependencies cpio
+    > haikuporter cpio
     # we see that we get past the make_path.c error now, yay! but a new problem arises...
     ../lib/libpax.a(rtapelib.o): In function `rmt_open__':
     rtapelib.c:(.text+0x85c): undefined reference to `gethostbyname'
@@ -55,7 +55,7 @@ To fix this, we'll modify configure.ac, and add a check for gethostbyname with a
 
 Let's try to build the package once more!
 
-    > haikuporter --no-dependencies cpio
+    > haikuporter cpio
     grabbing cpio-2.12-1-x86_gcc2.hpkg ...
 
 This time, the build finishes successfully! So let's commit our final change to the sources. Back to our second Terminal window:
@@ -66,7 +66,7 @@ This time, the build finishes successfully! So let's commit our final change to 
 
 We can now close this Terminal window, and go back to our first to finish up and test out our work.
 
-    > haikuporter --no-dependenices -e cpio
+    > haikuporter -e cpio
     Extracting patchset for cpio-2.12.tar.gz
     > ls patches
     cpio-2.12.patchset   cpio-2.12.patchset.old
@@ -74,7 +74,7 @@ We can now close this Terminal window, and go back to our first to finish up and
     lpe cpio-2.12.recipe
     # Now we can add a line as follows: PATCHES="cpio-2.12.patchset"
     # Save and close our updated recipe
-    > haikuporter --no-dependencies --force cpio
+    > haikuporter --force cpio
 
 This time, HaikuPorter will delete the source tree, and start the build from scratch. This allows us to test
 that the patching actually works. It will run through the whole process, and at the beginning, you will see
