@@ -67,12 +67,13 @@ Here's a list of all input environment variables:
  * **$postInstallDir:** The absolute directory for post-install scripts.
  * **$preferencesDir:** The absolute directory for preflets.
  * **$prefix:** The absolute base directory of the port (i.e. the installation location).
+ * **$preUninstallDir:** The absolute directory for pre-uninstall scripts.
  * **$relativeAddOnsDir:** `$addOnsDir` as a relative directory (to `prefix`).
  * **$relativeAppsDir:** `$appsDir` as a relative directory (to `prefix`).
  * **$relativeBinDir:** `$binDir` as a relative directory (to `prefix`).
  * **$relativeDataDir:** `$dataDir` as a relative directory (to `prefix`).
  * **$relativeDataRootDir:** `$dataRootDir` as a relative directory (to `prefix`).
- * **$relativDebugInfoDir:** `$debugInfoDir` as a relative directory (to `prefix`).
+ * **$relativeDebugInfoDir:** `$debugInfoDir` as a relative directory (to `prefix`).
  * **$relativeDevelopDir:** `$developDir` as a relative directory (to `prefix`).
  * **$relativeDevelopDocDir:** `$developDocDir` as a relative directory (to `prefix`).
  * **$relativeDevelopLibDir:** `$developLibDir` as a relative directory (to `prefix`).
@@ -88,6 +89,7 @@ Here's a list of all input environment variables:
  * **$relativeOldIncludeDir:** `$oldIncludeDir` as a relative directory (to `prefix`).
  * **$relativePostInstallDir:** `$postInstallDir` as a relative directory (to `prefix`).
  * **$relativePreferencesDir:** `$preferencesDir` as a relative directory (to `prefix`).
+ * **$relativePreUninstallDir:** `$preUninstallDir` as a relative directory (to `prefix`).
  * **$relativeSbinDir:** `$binDir` as a relative directory (to `prefix`).
  * **$relativeSettingsDir:** `$settingsDir` as a relative directory (to `prefix`).
  * **$relativeSharedStateDir:** `$sharedStateDir` as a relative directory (to `prefix`).
@@ -107,11 +109,11 @@ When the ports tree for cross-builds is active, there are some more variables av
 
  **TODO:** it would be useful to be able to specify some kind of prefix for all of the above variables, as otherwise there can be namespace clashes with the actual build process used by specific port (git is an example).
 
-## Shell Functions
+### Shell Functions
 
 The following shell functions are defined by HaikuPorter to make them available to the build recipe script:
 
-### addAppDeskbarSymlink()
+#### addAppDeskbarSymlink()
 
 * **usage:** `addAppDeskbarSymlink <appPath> [ <entryName> ]`
 * **purpose:** Creates a Deskbar symlink for an application.
@@ -119,7 +121,7 @@ The following shell functions are defined by HaikuPorter to make them available 
     * **appPath:** The absolute path to the application executable.
     * **entryName:** The name of the application as it shall appear in the Deskbar. Can be omitted, in which case the file name of the application executable is used.
 
-### addPreferencesDeskbarSymlink()
+#### addPreferencesDeskbarSymlink()
 
 * **usage:** `addPreferencesDeskbarSymlink <appPath> [ <entryName> ]`
 * **purpose:** Creates a Deskbar symlink for a preferences application.
@@ -127,7 +129,7 @@ The following shell functions are defined by HaikuPorter to make them available 
     * **appPath:** The absolute path to the application executable.
     * **entryName:** The name of the application as it shall appear in the Deskbar. Can be omitted, in which case the file name of the application executable is used.
 
-### defineDebugInfoPackage()
+#### defineDebugInfoPackage()
 
 * **usage:** `defineDebugInfoPackage [ --directory <toDirectory> ] <basePackageName> <path> ...`
 * **purpose:** Defines a debug info package for another package. Must be invoked at top level (i.e. not in one of the action functions). The specified base package contains the specified files from which debug infos shall be extracted. At the end of the installation phase (i.e. after 'INSTALL' returns) the debug infos are extracted into separate files and moved into a respective debug info package.
@@ -136,7 +138,7 @@ The following shell functions are defined by HaikuPorter to make them available 
     * **basePackageName:** The name of the base package the files belong to. This also defines the name of the debug info package (`<basePackageName>_debuginfo`) and its dependency.
     * **path:** The path to a file from which the debug info shall be extracted. An arbitrary number of files can be specified.
 
-### extractDebugInfo()
+#### extractDebugInfo()
 
 * **usage:** `extractDebugInfo <path> <debugInfoPath>`
 * **purpose:** Extracts the debug info from a file into a debug info file.
@@ -350,6 +352,12 @@ The licenses should either be picked from the list in /system/data/licenses, or 
 #### POST_INSTALL_SCRIPTS
 * **Type:** Multiline-String, one prefix-relative file path per line (empty lines will be ignored).
 * **Purpose:** Specifies shell scripts that are to be executed when the package is installed (or updated). Can be used to e.g. generate host specific data (like SSH host keys).
+* **Required:** No
+* **Default:** `""`
+
+#### PRE_UNINSTALL_SCRIPTS
+* **Type:** Multiline-String, one prefix-relative file path per line (empty lines will be ignored).
+* **Purpose:** Specifies shell scripts that are to be executed when the package is uninstalled. Can be used to clean up any changes made by post-install scripts. Don't delete user data that the user might want to keep if the package is installed again later!
 * **Required:** No
 * **Default:** `""`
 
