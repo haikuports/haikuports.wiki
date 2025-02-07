@@ -48,6 +48,7 @@ libVersionCompat
 GLOBAL_WRITABLE_FILES
 USER_SETTINGS_FILES
 POST_INSTALL_SCRIPTS
+PRE_UNINSTALL_SCRIPTS
 PACKAGE_USERS
 PACKAGE_GROUPS
 
@@ -77,7 +78,7 @@ INSTALL()
 TEST()
 ```
 Remarks:
-* Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `DISABLE_SOURCE_PACKAGE`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `POST_INSTALL_SCRIPTS`, `PACKAGE_USERS`, `PACKAGE_GROUPS`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`, `TEST_REQUIRES`.
+* Some variables are optional: `SOURCE_FILENAME`, `SOURCE_DIR`, `PATCHES`, `ADDITIONAL_FILES` `SECONDARY_ARCHITECTURES`, `DISABLE_SOURCE_PACKAGE`, `GLOBAL_WRITABLE_FILES`, `USER_SETTINGS_FILES`, `POST_INSTALL_SCRIPTS`, `PRE_UNINSTALL_SCRIPTS`, `PACKAGE_USERS`, `PACKAGE_GROUPS`, `CONFLICTS`, `REPLACES`, `SUPPLEMENTS`, `FRESHENS`, `TEST_REQUIRES`.
 * The `defineDebugInfoPackage` macro is optional.
 * `PATCH()`, `BUILD()` and `TEST()` are optional.
 * Some _user_ variables are optional, **not official** and ignored outside of the recipe: `srcGitRev`, `commandSuffix`, [`commandBinDir`](#using-the-commandbindir-user-variable), `relativeCommandBinDir` `libVersion`, [`libVersionCompat`](#using-the-libversioncompat-user-variable).
