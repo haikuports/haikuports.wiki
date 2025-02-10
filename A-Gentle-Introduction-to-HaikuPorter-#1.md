@@ -204,7 +204,7 @@ The sections in the bare recipe you will generally require. Missing some of thes
 
 Modify the recipe for your project: going through each section, replace the values and code as needed.
 
-For a reference on variables, functions and syntax, refer to [HaikuPorter BuildRecipes](HaikuPorter-BuildRecipes].
+For a reference on variables, functions and syntax, refer to [HaikuPorter BuildRecipes](HaikuPorter-BuildRecipes).
 
 While you are learning the ins and outs of Haikuporter, it is suggested that you stick to easily portable software. Figuring out what's wrong in a recipe or project source, what's missing, and how to resolve, are sometimes difficult tasks which are best avoided until you familiarize yourself with the system.
 
