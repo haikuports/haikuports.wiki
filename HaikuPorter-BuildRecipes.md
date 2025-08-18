@@ -194,8 +194,8 @@ The following shell functions are defined by HaikuPorter to make them available 
 These are the global (i.e. one instance per port) environment variables recognized by HaikuPorter-
 
 #### BUILD_PACKAGE_ACTIVATION_PHASE
-* **Type:** String - one of ['BUILD', 'TEST' or 'INSTALL']
-* **Purpose:** Tell HaikuPorter in which build phase the build package(s) should be activated. By default, this happens just before the `BUILD` phase, but if a port depends on being able to execute its own binaries during the build (`autoconf` is an example), this must happen at a later phase (usually `INSTALL`).
+* **Type:** String - one of ['BUILD' or 'INSTALL']
+* **Purpose:** Tell HaikuPorter in which build phase the build package(s) should be activated. By default, this happens just before the `BUILD` phase, but if a port depends on being able to execute its own binaries during the build (`autoconf` is an example), this must happen at a later phase (i.e. `INSTALL`). If the build packages are activated at the BUILD stage, they will also be activated for testing the port.
 * **Required:** No
 * **Default:** 'BUILD'
 
