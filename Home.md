@@ -39,7 +39,7 @@ alias hp="haikuporter -S -j8 --no-source-packages --get-dependencies"
 
 You can use this page to check packages which need an update to a newer version:
 
-https://repology.org/metapackages/outdated-in-repo/haikuports_master/q/
+https://repology.org/projects/?inrepo=haikuports_master&outdated=1
 
 Get Involved
 ------------------------------------
