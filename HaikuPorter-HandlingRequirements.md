@@ -42,7 +42,7 @@ Those declarations usually refer to commands that are needed by the port's build
 Requires Specification Syntax
 ------------------------------
 
-Individual entries in any of the requires specifications need to adhere to the following syntax (please see [The .PackageInfo](https://dev.haiku-os.org/wiki/PackageManagement/BuildingPackages#The.PackageInfo) for more details:
+Individual entries in any of the requires specifications need to adhere to the following syntax (please see [The .PackageInfo](https://www.haiku-os.org/docs/develop/packages/BuildingPackages.html#the-packageinfo) for more details:
 ```
 required_entity		::= [type ":"] entity_name [ version_operator version_ref ]
 type                    ::= "cmd" | "devel" | "lib" | ...
