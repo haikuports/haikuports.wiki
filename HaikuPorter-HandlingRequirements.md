@@ -10,12 +10,12 @@ Provides
 
 Each package must declare what it provides. This can be commands, libraries, virtual entities, etc., but must include an entity matching the package name (as it provides the entity representing that package).
 
-The provides must be added to the `PROVIDES` variable in the build recipe. More details on declaring provides can be found in [the provides section of the packaging policy](https://dev.haiku-os.org/wiki/PackageManagement/PackagingPolicy#ProvidesDeclaration).
+The provides must be added to the `PROVIDES` variable in the build recipe. More details on declaring provides can be found in [the provides section of the packaging policy](https://www.haiku-os.org/docs/develop/packages/PackagingPolicy.html#provides-declaration).
 
 Requires
 ------------------------------
 
-Runtime requirements of a port must be added to the `REQUIRES` variable in the build recipe (for ports generating more than a single package, different sets of declarations shoulde be given in the `REQUIRES` variable of the respective package.
+Runtime requirements of a port must be added to the `REQUIRES` variable in the build recipe (for ports generating more than a single package, different sets of declarations should be given in the `REQUIRES` variable of the respective package.
 
 Those declarations can refer to commands that will be executed by the packaged software (but which aren't part of the port) and/or to shared runtime libraries implementing some functionality that the packaged software needs.
 
